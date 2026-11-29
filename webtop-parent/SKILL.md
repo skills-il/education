@@ -10,7 +10,7 @@ compatibility: "Requires a browser-capable agent (Cursor browser tools, computer
 ## Problem
 
 Israeli parents check Webtop (וובטופ, by Smart School) for homework, teacher notes and reinforcements. The Hebrew UI, cookie banner, session expiry and a stale notifications list make a naive "open the site and look" pass miss today's work. This skill is the read-only procedure: menu navigation only, two sources merged, never conclude from the student card alone.
-This skill can be used to help AI assistans to check for homeworks and update you proactively.
+This skill can be used to help AI assistants to check for homeworks and update you proactively.
 
 ## Safeguards
 
