@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "skill": "webtop-parent",
+  "generated_at": "2026-11-29T00:00:00Z",
+  "claims": [
+    {
+      "claim_id": "product-webtop-smartschool",
+      "claim": "Webtop is Smart School's app/portal for teachers, parents and students; the vendor site lists כרטיס תלמיד, a reports-and-notifications module, and יישומון Webtop למורים הורים ותלמידים.",
+      "source_url": "https://www.smartschool.co.il",
+      "raw_snippet": "יישומון Webtop למורים הורים ותלמידים",
+      "fetched_at": "2026-11-29",
+      "appears_in": ["SKILL.md", "SKILL_HE.md", "metadata.json"],
+      "verified_via": "WebFetch of smartschool.co.il marketing homepage; also Play Store listing com.smartschool.webtop",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "claim_id": "parent-site-url",
+      "claim": "The parent/student Webtop web app is at webtop.smartschool.co.il and redirects to /account/login. The cookie control is אשר cookies; כניסה stays disabled until cookies are accepted and the password field is filled. A separate הזדהות משרד החינוך button is also disabled until then.",
+      "source_url": "https://webtop.smartschool.co.il",
+      "raw_snippet": "היי, טוב לראות אותך מסך כניסה למערכת Webtop; buttons: אשר cookies, כניסה (disabled), הזדהות משרד החינוך (disabled); fields: שם משתמש, סיסמה",
+      "fetched_at": "2026-11-29",
+      "appears_in": ["SKILL.md", "SKILL_HE.md", "references/ui-map.md"],
+      "verified_via": "browser: opened https://webtop.smartschool.co.il, landed on /account/login, title WebTop. Cookie banner focused. No credentials entered; no student data recorded.",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "claim_id": "student-card-categories",
+      "claim": "Parent/student כרטיס תלמיד categories include אירועי שיעור, נושאי שיעור ושיעורי בית, הערת מחנך/ת and הערות מעקב; visibility is school-controlled.",
+      "source_url": "https://webtop.zendesk.com/hc/he/articles/360009352999",
+      "raw_snippet": "הקטגוריות הנמצאות בכרטיס התלמיד: אירועי שיעור ... נושאי שיעור ושיעורי בית ... הערת מחנך/ת ... הערות מעקב",
+      "fetched_at": "2026-11-29",
+      "appears_in": ["SKILL.md", "SKILL_HE.md", "references/ui-map.md"],
+      "source_label": "Webtop Zendesk — כרטיס תלמיד להורה/תלמיד",
+      "verified_via": "WebFetch of the Zendesk article",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "claim_id": "homework-calendar",
+      "claim": "The נושאי שיעור ושיעורי בית view shows topics taught, homework given, or cancelled lessons; dates are changed with לוח השנה.",
+      "source_url": "https://webtop.zendesk.com/hc/he/articles/360009352999",
+      "raw_snippet": "במסך זה נוכל לצפות בנושאי השיעורים שנלמדו, בשיעורי הבית שניתנו או לחלופין לבדוק האם השיעור בוטל. למעבר בין תאריכים נלחץ על אייקון \"לוח השנה\" ונבחר את התאריך הרצוי.",
+      "fetched_at": "2026-11-29",
+      "appears_in": ["SKILL.md", "SKILL_HE.md", "references/ui-map.md"],
+      "verified_via": "WebFetch of the Zendesk student-card article (desktop section)",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "claim_id": "justification-is-write",
+      "claim": "From אירועי שיעור a parent can create בקשת הצדקה and click שליחה. This skill forbids those write actions.",
+      "source_url": "https://webtop.zendesk.com/hc/he/articles/360009352999",
+      "raw_snippet": "נוכל ליצור בקשת הצדקה למורה על אירוע שיעור מסויים של התלמיד, להוסיף קבצים רלוונטים ולרשום הערה בנושא בסיום נלחץ על \"שליחה\"",
+      "fetched_at": "2026-11-29",
+      "appears_in": ["SKILL.md", "SKILL_HE.md", "references/ui-map.md"],
+      "verified_via": "WebFetch of the Zendesk student-card article",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "claim_id": "notifications-module",
+      "claim": "Webtop includes קבלת התראות, which shows new information in the app; parent digital signatures are a separate module (אישורי הורים).",
+      "source_url": "https://webtop.zendesk.com/hc/he/articles/360009406179",
+      "raw_snippet": "קבלת התראות - מציג את כל המידע החדש ביישומון. אישורי הורים - הורים יכולים לחתום דיגיטלית על אישורים לילדיהם.",
+      "fetched_at": "2026-11-29",
+      "appears_in": ["SKILL.md", "SKILL_HE.md"],
+      "source_label": "Webtop Zendesk — צעדים ראשונים ביישומון וובטופ",
+      "verified_via": "WebFetch of the Zendesk first-steps article",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "claim_id": "parent-login-not-student-sso",
+      "claim": "Sign-in uses a school-issued username and password; Ministry of Education unified login is for students only when the school enabled it.",
+      "source_url": "https://webtop.zendesk.com/hc/he/articles/360009406179",
+      "raw_snippet": "כניסה למערכת תתבצע בצורה מאובטחת באמצעות שם משתמש וסיסמה שקיבלתם מבית הספר או לחילופין התחברות באמצעות הזדהות אחידה של משרד החינוך עבור תלמידים בלבד (במידה ובית הספר אפשר זאת).",
+      "fetched_at": "2026-11-29",
+      "appears_in": ["SKILL.md", "SKILL_HE.md", "references/ui-map.md"],
+      "verified_via": "WebFetch of the Zendesk first-steps article",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "claim_id": "school-controls-visibility",
+      "claim": "School administration decides which pedagogical data parents and students can see.",
+      "source_url": "https://webtop.zendesk.com/hc/he/articles/360009406179",
+      "raw_snippet": "הנהלת בית הספר אמונה על חשיפת הנתונים להורים ותלמידים.",
+      "fetched_at": "2026-11-29",
+      "appears_in": ["SKILL.md", "SKILL_HE.md"],
+      "verified_via": "WebFetch of the Zendesk first-steps article",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "claim_id": "stale-notifications-guard",
+      "claim": "A notifications list whose newest item is older than today can be stale; re-open התראות from the menu and refresh before concluding. Do not conclude 'nothing new' from the student-card view alone.",
+      "source_url": "https://webtop.zendesk.com/hc/he/articles/360009406179",
+      "raw_snippet": "קבלת התראות - מציג את כל המידע החדש ביישומון.",
+      "fetched_at": "2026-11-29",
+      "appears_in": ["SKILL.md", "SKILL_HE.md"],
+      "verified_via": "browser procedure 2026-11-29: a parent notifications list loaded with newest date older than the check day; treating it as complete missed same-morning homework notices. No student names, class codes or homework text were recorded. Zendesk confirms notifications are the 'new information' feed; the stale-cache behaviour is operational, not documented by the vendor.",
+      "verified_at": "2026-11-29"
+    }
+  ]
+}

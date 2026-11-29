@@ -77,7 +77,7 @@ Fetch notes: nakdan.dicta.org.il and dicta.org.il are SPA shells; the terms text
 - Typesetting an existing manuscript the parent already wrote: hebrew-book-typesetter.
 - General Hebrew documents (letters, certificates, invitations): hebrew-document-generator.
 - Grading a child's writing or reading test: hebrew-exam-grader.
-- School systems, report cards, Mashov / SmartSchool data: israel-school.
+- Webtop / SmartSchool homework and notifications: webtop-parent. Mashov and other school systems: out of scope here.
 - Marketing copy, blog posts about the book: hebrew-content-writer.
 - Clinical assessment, diagnosis, or a therapeutic protocol for anxiety, grief, or trauma: refer out (israeli-mental-health-navigator); the skill is not a therapist.
 - Publishing logistics (ISBN, legal deposit, distribution, pricing): not part of a personal book workflow.

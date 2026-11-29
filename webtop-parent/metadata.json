@@ -1,0 +1,78 @@
+{
+  "author": "ElDuderinos",
+  "version": "1.0.0",
+  "category": "education",
+  "tags": {
+    "he": [
+      "וובטופ",
+      "שיעורי-בית",
+      "התראות",
+      "כרטיס-תלמיד",
+      "חיזוקים",
+      "הורים",
+      "סמארט-סקול",
+      "ישראל"
+    ],
+    "en": [
+      "webtop",
+      "homework",
+      "notifications",
+      "student-card",
+      "reinforcements",
+      "parents",
+      "smartschool",
+      "israel"
+    ]
+  },
+  "display_name": {
+    "he": "וובטופ להורים",
+    "en": "Webtop for parents"
+  },
+  "display_description": {
+    "he": "קורא שיעורי בית, הערות מורים, חיזוקים והתראות מפורטל ההורים של וובטופ (SmartSchool) במצב קריאה בלבד. נכנס עם חשבון ההורה, פותח כרטיס תלמיד, נושאי שיעור ושיעורי בית, אירועי שיעור והתראות דרך התפריט, בודק שרשימת ההתראות אינה ישנה, ומדווח רק על מה שחדש. תשתמשו כשצריך לבדוק וובטופ או שיעורי בית. אל תשתמשו למשווב, לשליחת הודעות או לחתימה על טפסים.",
+    "en": "Reads homework, teacher notes, reinforcements and notifications from the Webtop (SmartSchool) parent portal in read-only mode. Signs in as the parent, opens the student card, lesson-and-homework view, lesson events and notifications through the on-screen menu, checks that the notifications list is not stale, and reports only what is new. Use when a parent wants to check Webtop homework. Do NOT use for Mashov, sending messages, or signing forms."
+  },
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "github-copilot",
+    "windsurf",
+    "opencode",
+    "codex",
+    "openclaw",
+    "antigravity",
+    "gemini-cli",
+    "grok-build",
+    "chatgpt",
+    "claude-ai",
+    "claude-desktop",
+    "manus",
+    "gemini-spark",
+    "grok"
+  ],
+  "openclaw": true,
+  "volatility": "high",
+  "authoritative_sources": [
+    {
+      "url": "https://webtop.zendesk.com/hc/he/articles/360009352999",
+      "type": "vendor",
+      "language": "he"
+    },
+    {
+      "url": "https://webtop.zendesk.com/hc/he/articles/360009406179",
+      "type": "vendor",
+      "language": "he"
+    },
+    {
+      "url": "https://www.smartschool.co.il",
+      "type": "vendor",
+      "language": "he"
+    },
+    {
+      "url": "https://webtop.smartschool.co.il",
+      "type": "vendor",
+      "language": "he"
+    }
+  ],
+  "domain_checklist_version": 1
+}
