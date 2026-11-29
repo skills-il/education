@@ -14,3 +14,6 @@ __pycache__/
 
 # Python bytecode
 *.py[cod]
+
+# Playwright MCP artifacts (page snapshots, screenshots, console logs)
+.playwright-mcp/

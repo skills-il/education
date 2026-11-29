@@ -10,6 +10,7 @@ compatibility: "Requires a browser-capable agent (Cursor browser tools, computer
 ## Problem
 
 Israeli parents check Webtop (וובטופ, by Smart School) for homework, teacher notes and reinforcements. The Hebrew UI, cookie banner, session expiry and a stale notifications list make a naive "open the site and look" pass miss today's work. This skill is the read-only procedure: menu navigation only, two sources merged, never conclude from the student card alone.
+This skill can be used to help AI assistans to check for homeworks and update you proactively.
 
 ## Safeguards
 
@@ -113,7 +114,7 @@ Do not paste screenshots into files. Do not dump the full notifications table.
 
 ### Example 1: Daily homework check
 
-User says: "תפתח וובטופ ותגיד לי אם יש שיעורי בית"
+User says: "Open webtop and check for my kid's homework"
 
 Result: Sign in as the parent, select the student they named, read this week's נושאי שיעור ושיעורי בית, open התראות last, apply the stale-list guard, merge with אירועי שיעור, reply with the report template in Hebrew.
 
@@ -144,6 +145,12 @@ Solution: Compare the newest item's date to today. If older, re-open התראו�
 
 Cause: The school did not expose that כרטיס תלמיד category.
 Solution: Skip it. Name the missing tile. Do not invent grades, notes or homework.
+
+
+### Error: Getting 403 error when trying to enter the site
+
+Cause: The site blocks non Israeli IPs
+Solution: Use an Israeli VPN or server.
 
 ## Additional resources
 
