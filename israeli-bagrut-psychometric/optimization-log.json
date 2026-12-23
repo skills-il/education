@@ -1,6 +1,17 @@
 {
   "cycles": [
     {
+      "version": "1.4.3",
+      "date": "2026-12-23",
+      "lessons": [
+        "Correction release: errors only, no new features.",
+        "70/30 is the grade of one questionnaire, not of the whole subject. The old wording was repeated in the skill files, a worked example, the script label and the calculator, so search all of them when a formula changes.",
+        "Compulsory subjects are listed by sector. English at 4 units, new-immigrant steps for external examinees, accommodation dates, appeal windows, the reservist notice and the final winter timetable were corrected.",
+        "The Technion publishes one formula for most tracks and estimated thresholds, and pays +30 for every subject in its science/technology combination.",
+        "NITE moved its three-domain pages, so citations to them were replaced. Check that each cited page still holds its quote at the start of a cycle."
+      ]
+    },
+    {
       "version": "1.4.1",
       "date": "2026-08-27",
       "lessons": [

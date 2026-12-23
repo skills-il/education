@@ -2,13 +2,10 @@
 
 Everything here is about מאל"ו (NITE) rather than the Ministry of Education.
 
-**Sourcing status, read this first.** The fees in section 4 and the test-family routing in section 5
-were read directly off nite.org.il on 2026-08-27 and are carried in `evidence.json`. The retake rules
-in section 1, the accommodations timing in section 2 and the re-check deadlines in section 3 are
-**NOT independently confirmed against a NITE page in this cycle** and carry no evidence entry. Treat
-them as a checklist of the right questions to ask NITE, not as figures to quote to a student. Where
-one of them decides a student's action, send them to NITE to confirm. Re-verify the whole file each
-cycle: this is the fastest-moving material in the skill.
+**Sourcing status, read this first.** Sections 2, 4 and 6 were read on nite.org.il on 2026-12-23. The
+retake rules in section 1 and the re-check deadlines in section 3 are **NOT confirmed** in this file:
+treat them as questions to ask NITE, not as figures to quote. This is the fastest-moving material in
+the skill, so open the page again before a student acts on a date or an amount.
 
 ## 1. Retaking the psychometric
 
@@ -22,10 +19,8 @@ cycle: this is the fastest-moving material in the skill.
 
 ## 2. Accommodated testing (תנאים מותאמים)
 
-- The request deadline is the **same date as the registration deadline** for the sitting (this one IS
-  confirmed: NITE's calendar shows an identical date in the registration and accommodations columns on
-  every row). There is no
-  extra window, which is the trap: a student who registers on the closing day has already missed it.
+- The request deadline is the **same date as the registration deadline** for the session. Extra documents and appeals must also arrive by then, and a check takes up to 25 working days. NITE recommends filing **at least two months before**; in the last month there will most likely be no time to add documents or appeal. For April 2027 file now, for July by 13.3.2027, for September by 12.5.2027.
+- Ask again for every new session, and separately for AMIRNET.
 - Accommodated sittings run alongside each regular date or within about three weeks of it.
 - Held in Israel only.
 - An accommodated candidate sitting in a language other than Hebrew gets **YAELNET** free at a NITE
@@ -42,13 +37,14 @@ cycle: this is the fastest-moving material in the skill.
 
 ## 4. Fees and money
 
-- Psychometric, September 2026 sitting: **665 NIS**. NITE had not published the fee for the
-  December 2026, April 2027 or July 2027 sittings. Do not present 665 as the standing fee.
+- Psychometric: 495 NIS standard, 745 late, 1,240 on the test day, 90 to change the date.
 - Late registration: **150 percent** of the regular fee, up to 8 business days before.
-- Cancellation: free within 48 hours; 5 percent within 14 days; 15 percent after that but before
+- Cancelling the **psychometric**: free within 48 hours; 5 percent within 14 days; 15 percent after that but before
   registration closes; 30 percent after closing.
-- Date change after closing: **18 percent**.
-- **AMIRNET: 315 NIS**, and 142 NIS to change the date.
+- Changing the psychometric date: free until registration closes. After that, possible only from a week
+  after the test, for **18 percent** of the fee.
+- **AMIRNET: 315 NIS.** Changing the date or place is free until two working days before the test, and
+  costs 142 NIS after the test day. Cancelling has its own terms: https://www.nite.org.il/registration-changes/
 - No fee-reduction or exemption path was found on NITE's site. This was searched for positively
   rather than assumed absent, and the result is UNVERIFIED, not "there is none". Tell a student who
   needs one to ask NITE directly rather than telling them no such thing exists.
@@ -64,14 +60,15 @@ psychometric is not the entrance test for several of the most competitive tracks
 | מר"ב | A further medical-admission system |
 | מתא"ם | Admission to a master's in psychology |
 | יע"ל / יעלנט | Hebrew-knowledge test for non-Hebrew examinees. Free straight after a non-Hebrew PET. Reported separately from the PET score; some institutions make it an admission condition, not merely placement |
-| אמירם / אמירנט | English placement, and from December 2026 the sole English measure for higher-education admission, since English leaves the psychometric |
+| אמירם / אמירנט | English placement, and from December 2026 the sole English measure for higher-education admission, since English left the psychometric |
 | מימ"ד, מת"ל, מכון אלה, שאו"ל | Further NITE instruments; route by name rather than guessing |
 
 ## 6. Score reporting
 
-- Institutions receive scores automatically only if the candidate listed them.
-- Forecast reporting dates are published per sitting: September 2026 to 18.10.2026; December 2026
-  to 20.1.2027.
+- Psychometric scores go automatically to Ben-Gurion, Bar-Ilan, Haifa, the Hebrew University, Tel Aviv,
+  the Technion, Ariel and the Open University. Another institution can be added in the personal area.
+- Forecast dates are published per session: December 2026 to 20.1.2027, April 2027 to 3.6.2027, July 2027
+  to 15.8.2027, September 2027 to 22.10.2027.
 
 ## 7. Appeals on the Bagrut side
 

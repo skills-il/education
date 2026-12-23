@@ -2,17 +2,23 @@
 
 ## Mandatory Subjects
 
-Every student must take the following core subjects to receive a Bagrut certificate. The exact unit counts vary by education sector (state, state-religious, Arab, Druze) and year, so confirm per-sector counts on the Ministry of Education site. Typical counts:
+The compulsory subjects depend on the education sector. Ask it first. Units at the minimum level, from the Ministry's eligibility page and circular 0230:
 
-| Subject | Typical Units | Notes |
-|---------|---------------|-------|
-| Hebrew language and expression (לשון והבעה) | ~2 units | Grammar, comprehension, and written expression (in the Arab/Druze sector, Arabic is the language of instruction) |
-| Hebrew Literature (ספרות) | 2 units | Literary analysis |
-| Bible / Tanakh (תנ"ך) | 2 units | Biblical texts and commentary |
-| History (היסטוריה) | 2 units | Israel and world history |
-| Civics (אזרחות) | 1-2 units | Civic studies |
-| English | 3-5 units | Can be taken at higher levels for bonus |
-| Mathematics | 3-5 units | Can be taken at higher levels for bonus |
+| Subject | State (Jewish) | State-religious | Charedi (atzmai) | Arab | Druze |
+|---|---|---|---|---|---|
+| Bible (תנ"ך) | 2 | 3 | 3 | - | - |
+| Oral law (תושב"ע) / Judaism (יהדות) | - | 3 | 3 | - | - |
+| Literature (ספרות) | 2 | 2, together with Jewish thought | 2 | - | - |
+| Hebrew (עברית) | 2 | 2 | 2 | 3 | 3 |
+| Arabic (ערבית) | - | - | - | 3 | 3 |
+| Heritage (תרבות ומורשת) | - | - | - | 1 (Islam or Christianity) | 1 (Druze) |
+| History (היסטוריה) | 2 | 2 | 2 | 2 | 2 |
+| Civics (אזרחות) | 2 | 2 | 2 | 2 | 2 |
+| Mathematics | 3 | 3 | 3 | 3 | 3 |
+| English | 3 | 3 | 3 | 3 | 3 |
+| **Core total** | **16** | **20** | **20** | **17** | **17** |
+
+English and Mathematics can be taken at 3 to 5 units. Three units of English are enough for the certificate; the Technion, TAU, HUJI and BGU ask for 4 or more.
 
 ## Common Elective Subjects (5-Unit Options)
 
@@ -42,34 +48,35 @@ The verified per-institution tables for the Technion and Tel Aviv University are
 The headline figures, verified 2026-08-27: 5-unit Mathematics is +30 at the Technion
 and +35 at TAU. 5-unit English is **+25 at both** (a widely repeated "+20 for
 humanities and English" is wrong for both institutions). The Technion pays +25, not
-+20, for Literature, Bible, History, English and Arabic at 5 units, reserving +20 for
-its "other listed subjects" group. 4-unit English at +12.5 is a TAU figure only.
++20, for Literature, Bible, History, English and Arabic at 5 units, and for its
+recognized technological subjects, computer science among them. Its "other listed
+subjects" get +20. 4-unit English at +12.5 is a TAU figure only.
 
 ### How Bonus Points Work
 
-1. Calculate the final subject grade (70% exam + 30% magen)
+1. Take the final subject grade from the certificate (70/30 gives one questionnaire only)
 2. If the subject is 5 units and the grade is at least 60, add the flat bonus your target university assigns to that subject
 3. Use the grade WITH bonus for calculating the Bagrut weighted average
 4. The bonus does NOT appear on the Bagrut certificate itself; each university applies its own table
 
 ### Example Calculation
 
-A student with the following 5-unit math grade, applying at the Technion (math bonus +30):
-- Exam score: 88
-- Magen score: 92
-- Final grade: (88 x 0.7) + (92 x 0.3) = 61.6 + 27.6 = 89.2
-- Grade is at least 60, so the +30 Technion math bonus applies
-- Grade for average calculation: 89.2 + 30 = 119.2
+5-unit Mathematics, two questionnaires, applying at the Technion (math bonus +30):
+- Paper one, exam 88 and magen 92: (88 x 0.7) + (92 x 0.3) = 61.6 + 27.6 = 89.2
+- Paper two, exam 76 and magen 84: 53.2 + 25.2 = 78.4
+- At example weights of 60/40 (ask the school for its own): 53.52 + 31.36 = 84.9
+- The final grade is at least 60, so the bonus applies: 84.9 + 30 = 114.9
 - At Tel Aviv University the same subject would get +35 instead
 - Note that this example computes a single subject. Universities then build a **best
   average**, dropping the subjects that pull the average down rather than averaging
-  the whole certificate, so a plain all-subject average understates the applicant.
+  the whole certificate, so a plain all-subject average usually understates the applicant.
 
 ## Minimum Requirements for Bagrut Certificate
 
-- At least 21 study units total
+- At least 21 study units total (22 for external examinees on the state-religious and charedi tracks)
 - Passing grade 55. One failing grade (45-54) is tolerated, provided it is not in the mother tongue (Hebrew or Arabic) and not in social involvement (mtorevut chevratit).
-- At least one subject at the 5-unit (moogbar) level. **English at 5 units does not count** for this requirement, so it must be mathematics or another qualifying subject.
+- At least one subject at the 5-unit (moogbar) level. **English at 5 units does not count** for this requirement, so it must be mathematics or another qualifying subject. For external examinees, 3-unit biology counts towards the units but never as this subject.
+- School-assessed conditions: introduction to sciences (exempt with two different 5-unit science subjects), two general-education subjects, physical education, and social involvement (code 1 blocks the certificate)
 - Some schools require additional subjects based on their track (megama)
 
 ## Special Tracks (Megamot)
@@ -87,16 +94,16 @@ Israeli high schools offer specialized tracks:
 
 ## New Immigrant (Oleh Chadash) Benefits
 
-Students who made Aliyah receive the following accommodations:
-- **Hebrew-level bonus** on Bagrut exams: +10 points at basic Hebrew level (alef) or +15 points at levels bet/gimel
+Students who made Aliyah receive the following accommodations. External examinees must ask for theirs by the end of registration (see `university-admission-guide.md`):
+- **Points bonus** in every subject sat on the regular written paper in Hebrew: +10 if they entered Israeli school in grades 1-3 (level alef), +15 if in grades 4-8 (bet) or 9-12 (gimel). The level is NOT a Hebrew-proficiency level
 - Extended time on exams
 - Adapted / simplified Hebrew language in exam questions
 - Use of a dictionary during exams
-- Benefits duration: 10 years from the date of Aliyah, or until age 23, whichever is later (Ethiopian immigrants: 12 years). The separate 4-year figure refers to returning-resident (toshav chozer) status, not the new-immigrant bonus.
+- Benefits duration: 10 years from the date of Aliyah, or until age 23, whichever is later (Ethiopian immigrants: 12 years or until age 25). The separate 4-year figure refers to returning-resident (toshav chozer) status, not the new-immigrant bonus.
 
 ## Sources
 
-- Ministry of Education: https://edu.gov.il
+- Certificate eligibility and compulsory subjects by sector: https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/
 - 5-Point Bagrut Handbook (February 2025): https://meyda.education.gov.il/files/pop/0files/english/Chativa-Elyona/Bagrut/updates/5pointsbooklet2025.pdf
 - 3-Point Bagrut Handbook (February 2025): https://meyda.education.gov.il/files/pop/0files/english/Chativa-Elyona/Bagrut/updates/3pointsbooklet2025.pdf
 
@@ -109,7 +116,7 @@ Students who made Aliyah receive the following accommodations:
 | יחידות לימוד | Yechidot Limud | Study units (1-5 scale) |
 | ממוצע בגרות | Memutza Bagrut | Bagrut GPA / weighted average |
 | פסיכומטרי | Psychometri | Psychometric entrance test (PET) |
-| מאל"ב (מרכז ארצי לבחינות ולהערכה) | MALAV / NITE | National Institute for Testing and Evaluation |
+| מאל"ו (המרכז הארצי לבחינות ולהערכה) | NITE | National Institute for Testing and Evaluation |
 | ציון סכם | Tziun Sekhem | Combined admission score |
 | חשיבה כמותית | Chashiva Kamutit | Quantitative reasoning |
 | חשיבה מילולית | Chashiva Milolit | Verbal reasoning |

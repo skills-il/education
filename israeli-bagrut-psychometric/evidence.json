@@ -1,95 +1,14 @@
 {
   "schemaVersion": "1.0",
   "skill": "israeli-bagrut-psychometric",
-  "generated_at": "2026-08-26T23:17:08+00:00",
+  "generated_at": "2026-12-23T00:25:25+00:00",
   "claims": [
-    {
-      "claim_id": "pet-dec-2026-reform-a",
-      "claim": "From the December 2026 winter session the English domain is separated out of the psychometric test, which then covers only verbal and quantitative reasoning; English is assessed solely by the AMIRNET test. English version of the same NITE page: https://www.nite.org.il/two-domain-psychometric-test/general-information/?lang=en",
-      "source_url": "https://www.nite.org.il/two-domain-psychometric-test/general-information/",
-      "raw_snippet": "החל ממועד חורף (דצמבר) 2026 יופרד תחום האנגלית מהבחינה הפסיכומטרית, והבחינה הפסיכומטרית תכלול שני תחומים בלבד: חשיבה מילולית וחשיבה כמותית. רמת האנגלית של המועמדים תיבחן אך ורק בבחינת אמירנט.",
-      "fetched_at": "2026-05-28T00:00:00Z",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md"
-      ]
-    },
-    {
-      "claim_id": "pet-dec-2026-reform-b",
-      "claim": "Scores from the current three-domain psychometric format stay valid after the change, for at least seven years.",
-      "source_url": "https://www.nite.org.il/two-domain-psychometric-test/general-information/?lang=en",
-      "raw_snippet": "There is no need to take the test again. The scores that were obtained for the three-domain PET are valid for at least seven years from the test date.",
-      "fetched_at": "2026-09-14T00:00:00Z",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md"
-      ]
-    },
-    {
-      "claim_id": "bagrut-passing-grade-55",
-      "claim": "The Bagrut passing grade is 55; a grade of 45-54 is failing. A full certificate requires at least 21 study units. Universities award flat per-subject 5-unit bonuses only when the subject grade is at least 60 (Technion: math +30, sciences +25, humanities/English +20; Tel Aviv University: math +35).",
-      "source_url": "https://admissions.technion.ac.il/calculation-of-the-median-grade/",
-      "raw_snippet": "הטכניון מעניק את מקדם ההטבה לציון 60 ומעלה",
-      "fetched_at": "2026-05-28T00:00:00Z",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md",
-        "references/bagrut-subjects-and-units.md",
-        "scripts/bagrut-calculator.py"
-      ]
-    },
-    {
-      "claim_id": "pet-scoring-scale",
-      "claim": "Each of the psychometric domain scores runs from 50 to 150, and each general psychometric score runs from 200 to 800. The verbal-domain score includes the writing task at 25% weight.",
-      "source_url": "https://www.nite.org.il/psychometric-entrance-test/scores/calculation/",
-      "raw_snippet": "סולם הציונים בכל אחד מהציונים הפסיכומטריים הכלליים הוא מ-200 עד 800",
-      "fetched_at": "2026-05-28T00:00:00Z",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md"
-      ]
-    },
-    {
-      "claim_id": "bagrut-rights-kolzchut",
-      "claim": "Bagrut retakes (moed bet, grade improvement), school-grade appeals, learning-disability accommodations, and reserve-duty accommodations are administered per Ministry of Education rules and summarized on Kol Zchut.",
-      "source_url": "https://www.kolzchut.org.il/he/בחינות_בגרות",
-      "raw_snippet": "בחינות בגרות",
-      "fetched_at": "2026-05-28T00:00:00Z",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md"
-      ]
-    },
-    {
-      "claim_id": "reference-urls",
-      "claim": "Authoritative and reference URLs used by this skill: https://admissions.technion.ac.il/calculation-of-the-median-grade/ https://apps.education.gov.il/Mankal/horaa.aspx?siduri=285 https://apps.education.gov.il/Mankal/horaa.aspx?siduri=83 https://che.org.il https://che.org.il/en/ https://edu.gov.il https://exams.education.gov.il/certificates/composition-of-certificate/ https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/ https://go.tau.ac.il/b.a_direct/how-to-calculate https://go.tau.ac.il/he/psychometric-test https://meyda.education.gov.il/files/pop/0files/english/Chativa-Elyona/Bagrut/updates/3pointsbooklet2025.pdf https://meyda.education.gov.il/files/pop/0files/english/Chativa-Elyona/Bagrut/updates/5pointsbooklet2025.pdf https://new.huji.ac.il https://www.bgu.ac.il https://www.biu.ac.il https://www.haifa.ac.il https://www.kolzchut.org.il/he/בחינות_בגרות https://www.kolzchut.org.il/he/התאמות_בבחינות_הבגרות_לתלמידים_עולים https://www.nite.org.il https://www.nite.org.il/en https://www.nite.org.il/other-tests/amirnet/ https://www.nite.org.il/practice-tests/ https://www.nite.org.il/practice-tests/?lang=en https://www.nite.org.il/test-dates-and-prices/ https://www.nite.org.il/two-domain-psychometric-entrance-test/ https://www.nite.org.il/two-domain-psychometric-entrance-test/scores/calculation/ https://www.tau.ac.il https://www.technion.ac.il",
-      "source_url": "https://www.nite.org.il/psychometric-entrance-test/",
-      "raw_snippet": "הרשמה רגילה 665 ₪ הרשמה מאוחרת * 1000 ₪ הרשמה ביום הבחינה * 1665 ₪ שינוי מועד הבחינה 120 ₪",
-      "fetched_at": "2026-08-26T22:36:47+00:00",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md",
-        "references/",
-        "scripts/"
-      ]
-    },
     {
       "claim_id": "pet-writing-task-weight",
       "claim": "The writing task counts for 25% of the verbal-reasoning domain score.",
-      "source_url": "https://www.nite.org.il/psychometric-entrance-test/scores/calculation/",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/scores/calculation/",
       "raw_snippet": "הציון בתחום החשיבה המילולית כולל את הציון במטלת הכתיבה במשקל 25%.",
-      "fetched_at": "2026-08-09T00:00:00Z",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md"
-      ]
-    },
-    {
-      "claim_id": "pet-domain-scale-50-150",
-      "claim": "Each of the three psychometric domain scores runs on a 50 to 150 scale.",
-      "source_url": "https://www.nite.org.il/psychometric-entrance-test/scores/calculation/",
-      "raw_snippet": "סולם הציונים בכל אחד משלושת התחומים הוא מ-50 עד 150.",
-      "fetched_at": "2026-08-09T00:00:00Z",
+      "fetched_at": "2026-12-23T00:12:21+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
@@ -100,7 +19,7 @@
       "claim": "In most Bagrut subjects the external exam is 70% of the final grade and the school assessment 30%; some subjects use a different split, and where alternative school-based assessment is heavy the school share can exceed 30%.",
       "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=285",
       "raw_snippet": "ברוב המקצועות משקל הבחינה החיצונית הוא 70% ומשקל ההערכה הבית-ספרית הוא 30% מהציון הסופי. עם זאת, יש מקצועות שבהם חלוקת משקל הציונים שונה",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
+      "fetched_at": "2026-12-23T00:14:05+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -110,13 +29,16 @@
     },
     {
       "claim_id": "bagrut-composition-30-70",
-      "claim": "The Ministry's certificate-composition page states the internal school assessment is 30% of the final subject grade and the external state exam 70%.",
+      "claim": "The 30% school grade and the 70% external exam are parts of the final grade of the QUESTIONNAIRE (שאלון), per the Ministry's certificate-composition page.",
       "source_url": "https://exams.education.gov.il/certificates/composition-of-certificate/",
-      "raw_snippet": "הערכה פנימית המוערכת ב-30% מהציון הסופי בשאלון), עם ציון הבחינה הממלכתית-חיצונית (הערכה חיצונית המוערכת ב-70%)",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
+      "raw_snippet": "הציון שנקבע לכל מקצוע הוא שילוב של ממוצע הציונים של הבחינות שנערכו בבית הספר (הערכה פנימית המוערכת ב-30% מהציון הסופי בשאלון), עם ציון הבחינה הממלכתית-חיצונית (הערכה חיצונית המוערכת ב-70%)",
+      "fetched_at": "2026-12-23T00:13:55Z",
       "appears_in": [
         "SKILL.md",
-        "SKILL_HE.md"
+        "SKILL_HE.md",
+        "references/bagrut-subjects-and-units.md",
+        "references/domain-checklist.md",
+        "scripts/bagrut-calculator.py"
       ]
     },
     {
@@ -124,43 +46,7 @@
       "claim": "In the two-domain psychometric general score the verbal and quantitative weights are equal. NITE also reports a quantitative-emphasis score weighting quantitative three times verbal, and a verbal-emphasis score weighting verbal three times quantitative.",
       "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/scores/calculation/",
       "raw_snippet": "בציון הדו-תחומי משקל הציון בתחום החשיבה המילולית ומשקל הציון בתחום החשיבה הכמותית שווים. בציון בדגש כמותי משקלו של הציון בתחום החשיבה הכמותית הוא פי שלושה ממשקל הציון בתחום החשיבה המילולית.",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md",
-        "references/domain-checklist.md"
-      ]
-    },
-    {
-      "claim_id": "pet-fee-two-domain-495",
-      "claim": "From the December 2026 two-domain psychometric test the fees are 495 NIS standard registration, 745 NIS late, 1,240 NIS on test day and 89 NIS to change the test date. Late and same-day registration are not offered at every session.",
-      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/",
-      "raw_snippet": "הרשמה רגילה 495 ₪ הרשמה מאוחרת * 745 ₪ הרשמה ביום הבחינה * 1240 ₪ שינוי מועד הבחינה 89 ₪",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md",
-        "references/domain-checklist.md"
-      ]
-    },
-    {
-      "claim_id": "pet-fee-three-domain-665",
-      "claim": "For the outgoing three-domain psychometric test (through September 2026) the fees are 665 NIS standard, 1,000 NIS late, 1,665 NIS on test day and 120 NIS to change the date.",
-      "source_url": "https://www.nite.org.il/psychometric-entrance-test/",
-      "raw_snippet": "הרשמה רגילה 665 ₪ הרשמה מאוחרת * 1000 ₪ הרשמה ביום הבחינה * 1665 ₪ שינוי מועד הבחינה 120 ₪",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md",
-        "references/domain-checklist.md"
-      ]
-    },
-    {
-      "claim_id": "pet-test-dates-2026-2027",
-      "claim": "Published psychometric sessions: 2-3.9.2026 (Hebrew, Arabic; registration closes 8.7.2026; score forecast 18.10.2026); 4 and 6.12.2026 (Hebrew, Arabic; closes 14.10.2026; forecast 20.1.2027); 18-19.4.2027 and 1.7.2027 (Hebrew, Arabic, combined Hebrew-English, Russian, French; close 10.2.2027 and 13.5.2027). No session lists a Spanish version.",
-      "source_url": "https://www.nite.org.il/psychometric-entrance-test/",
-      "raw_snippet": "2-3.9.2026 כ׳-כ״א אלול תשפ״ו אילת, דרום, ירושלים, מרכז, צפון עברית, ערבית 8.7.2026 18.10.2026 4,6.12.2026 כ״ד, כ״ו כסלו תשפ״ז דרום, ירושלים, מרכז, צפון עברית, ערבית 14.10.2026 20.1.2027",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
+      "fetched_at": "2026-12-23T00:12:21+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -169,22 +55,10 @@
     },
     {
       "claim_id": "pet-average-550",
-      "claim": "NITE states that most departments require a psychometric score close to the average, 550, and that only a small number of faculties such as medicine and law require an exceptionally high score. NITE publishes no standard deviation and no percentile band.",
-      "source_url": "https://www.nite.org.il/psychometric-entrance-test/scores/significance/",
+      "claim": "NITE states that most departments require a psychometric score close to the average, 550, and that only a small number of faculties such as medicine and law require an exceptionally high score.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/scores/significance/",
       "raw_snippet": "כדאי לדעת שמרבית חוגי הלימוד דורשים ציון פסיכומטרי קרוב לממוצע (550), ורק מספר קטן של חוגים ופקולטות, כגון רפואה ומשפטים, דורשים ציון גבוה במיוחד",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md",
-        "references/domain-checklist.md"
-      ]
-    },
-    {
-      "claim_id": "amirnet-scale-and-equivalence",
-      "claim": "AMIRNET is scored on a 50-150 scale and NITE states its scores are equivalent to AMIRAM and AMIR scores and to the English-domain score of the psychometric test.",
-      "source_url": "https://www.nite.org.il/other-tests/amirnet/scores/significance/",
-      "raw_snippet": "הציונים בבחינה ניתנים בסולם של 50-150. הציונים שקולים לציוני אמיר\"ם ואמי\"ר ולציוני תחום האנגלית בבחינה הפסיכומטרית.",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
+      "fetched_at": "2026-12-23T00:12:24+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -196,7 +70,7 @@
       "claim": "Immigrant-student levels for Bagrut accommodations are defined by the grade the student began studying in: level alef grades 1-3, level bet grades 4-8, level gimel grades 9-12. The points bonus is 10 points at level alef and 15 points at levels bet and gimel.",
       "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=83",
       "raw_snippet": "רמה א' תלמיד שהגיע לישראל והחל ללמוד באחת מהכיתות א'-ג' רמה ב' תלמיד שהגיע לישראל והחל ללמוד באחת מהכיתות ד'-ח' רמה ג' תלמיד שהגיע לישראל והחל ללמוד באחת מהכיתות ט'-י\"ב",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
+      "fetched_at": "2026-12-23T00:14:09+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -208,7 +82,7 @@
       "claim": "The immigrant points bonus is 10 points at level alef and 15 points at levels bet and gimel.",
       "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=83",
       "raw_snippet": "א. ברמה א' תינתן תוספת של 10 נקודות. ב. ברמות ב' ו-ג' תינתן תוספת של 15 נקודות.",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
+      "fetched_at": "2026-12-23T00:14:09+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -220,7 +94,7 @@
       "claim": "In the external written English Bagrut exam a 10-point bonus is given at all three immigrant levels, except to students who came from countries where English is an official language. The bonuses do not apply to alternative assessment, internal assessment, or the 30% school component.",
       "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=83",
       "raw_snippet": "בבחינת הבגרות החיצונית באנגלית בכתב, בכל הרמות (א', ב' ו-ג') תינתן על ידי המשרד תוספת של 10 נקודות לציון הסופי המשוקלל על ידי המשרד , למעט לתלמידים שהגיעו מארצות שבהן השפה הרשמית במדינה היא אנגלית.",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
+      "fetched_at": "2026-12-23T00:14:09+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -229,10 +103,10 @@
     },
     {
       "claim_id": "oleh-bonus-not-on-30-percent",
-      "claim": "The immigrant points bonuses do not apply to alternative assessment, internal assessment, or the thirty-percent school component.",
+      "claim": "The immigrant points bonuses do not apply to alternative assessment, internal assessment, or the 30% alternative-assessment component. They do apply to the annual grade (magen) that the school reports for a regular written Hebrew paper.",
       "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=83",
       "raw_snippet": "תוספות הניקוד אינן חלות בהערכה חלופית, בהערכה פנימית ובחלק של שלושים האחוזים",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
+      "fetched_at": "2026-12-23T00:14:09+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
@@ -240,10 +114,10 @@
     },
     {
       "claim_id": "oleh-bonus-track-exclusivity",
-      "claim": "An immigrant student either sits the special oleh question paper or sits the regular paper and receives the points bonus; the two are alternatives, not cumulative.",
+      "claim": "The points bonus applies to regular Hebrew-language written papers, not to an oleh question paper or a bilingual paper; students sitting a bilingual paper are not entitled to it.",
       "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=83",
-      "raw_snippet": "זכאי להיבחן בשאלון עולה חדש או לחילופין להיבחן בשאלון רגיל ולקבל תוספת ניקוד",
-      "fetched_at": "2026-08-26T22:34:35+00:00",
+      "raw_snippet": "ב חינת בגרות דו-לשונית אינם זכאים לתוספת נקודות בציון הבחינה",
+      "fetched_at": "2026-12-23T00:25:36+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
@@ -254,7 +128,7 @@
       "claim": "Immigrant students may sit the Bagrut with their entitlements for 10 years from the date of aliyah or until age 23, whichever is later; Ethiopian immigrants for 12 years or until age 25, whichever is later.",
       "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=83",
       "raw_snippet": "במשך 10 שנים מתאריך עלייתם ארצה או עד גיל 23, לפי המאוחר מהם",
-      "fetched_at": "2026-08-26T22:35:21+00:00",
+      "fetched_at": "2026-12-23T00:14:09+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -266,7 +140,7 @@
       "claim": "Ethiopian immigrant students are entitled for 12 years from aliyah or until age 25, whichever is later.",
       "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=83",
       "raw_snippet": "תלמידים עולים מאתיופיה יוכלו להיבחן בבחינות הבגרות על פי הזכויות המגיעות ל ה ם בלימודיהם ב חטיבה העליונה במשך 12 שנים מתאריך עלייתם ארצה או עד גיל 25",
-      "fetched_at": "2026-08-26T22:35:21+00:00",
+      "fetched_at": "2026-12-23T00:14:09+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -278,45 +152,54 @@
       "claim": "The Technion awards its bonus coefficient for a grade of 60 and above, and the bonus is additive: a grade of 90 in mathematics receives 30 points, so the grade is computed as 120.",
       "source_url": "https://admissions.technion.ac.il/calculation-of-the-median-grade/",
       "raw_snippet": "הטכניון מעניק את מקדם ההטבה לציון 60 ומעלה. מקדם ההטבה ניתן כתוספת של נקודות . הבונוס הוא חיבורי – לדוגמה: לציון 90 במתמטיקה התוספת תהיה שווה ל-30 נקודות. הציון יחושב כ-120.",
-      "fetched_at": "2026-08-26T22:35:21+00:00",
+      "fetched_at": "2026-12-23T00:18:58+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/university-admission-guide.md",
         "references/bagrut-subjects-and-units.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
     },
     {
       "claim_id": "technion-bonus-table-5units",
-      "claim": "Technion 5-unit bonuses: Mathematics +30; Physics, Chemistry, Biology, recognized technological subjects, and Literature/Bible/History/English/Arabic/Hebrew-for-Arabic-speakers +25; other listed subjects +20. Under the science/technology combination the bonus is 30 for mathematics, physics and chemistry, 25 for biology and 20 for technological subjects. Mathematics units count double in the best-average calculation.",
+      "claim": "Technion 5-unit bonuses: Mathematics +30; Physics, Chemistry, Biology, recognised technological subjects, and Literature/Bible/History/English/Arabic/Hebrew for Arabic speakers +25; other listed subjects +20. In the combination row the 30+ cell also spans biology and the recognised technological subjects.",
       "source_url": "https://admissions.technion.ac.il/calculation-of-the-median-grade/",
       "raw_snippet": "מקצוע ב-5 יח\"ל מתמטיקה פיזיקה כימיה ביולוגיה מקצועות טכנולוגיים מוכרים 1 ספרות, תנ\"ך, היסטוריה, אנגלית, ערבית, לשון עברית לדוברי ערבית מקצועות נוספים 2 יח\"ל 5* 5 5 5 5 5 5 בונוס רגיל 30+ 25+ 25+ 25+ 25+ 25+ 20+ בונוס למצרף מדעי/טכנולוגי 30+ 30+ 30+ 25+ 20+",
-      "fetched_at": "2026-08-26T22:35:21+00:00",
+      "fetched_at": "2026-12-23T00:18:58+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
+        "references/bagrut-subjects-and-units.md",
         "references/university-admission-guide.md",
-        "references/bagrut-subjects-and-units.md"
-      ]
+        "scripts/bagrut-calculator.py"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
     },
     {
       "claim_id": "technion-math-double-units",
       "claim": "For all Technion tracks except architecture and landscape architecture, mathematics units are counted double in the best-average calculation: 4 units count as 8 and 5 units as 10.",
       "source_url": "https://admissions.technion.ac.il/calculation-of-the-median-grade/",
       "raw_snippet": "לכל המסלולים, פרט לארכיטקטורה ולאדריכלות נוף, מחושב עבור מתמטיקה משקל כפול של יח\"ל בחישוב הממוצע המיטבי, כלומר: 4 יח\"ל = 8 יח\"ל, 5 יח\"ל = 10 יח\"ל.",
-      "fetched_at": "2026-08-26T22:35:21+00:00",
+      "fetched_at": "2026-12-23T00:18:58+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
-        "references/university-admission-guide.md"
-      ]
+        "references/domain-checklist.md",
+        "references/university-admission-guide.md",
+        "scripts/bagrut-calculator.py"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
     },
     {
       "claim_id": "tau-bonus-table",
-      "claim": "Tel Aviv University bonuses, awarded only when the subject grade is at least 60 and the grade is not given for a combination of subjects: Mathematics at 5 units +35; English, Physics, Chemistry, Biology, Arabic, Literature, History and Bible at 5 units +25; English and Mathematics at 4 units +12.5; other listed subjects +20 at 5 units and +10 at 4 units.",
-      "source_url": "https://go.tau.ac.il/b.a_direct/how-to-calculate",
+      "claim": "Tel Aviv University bonuses, awarded only when the subject grade is at least 60 and the grade is not given for a combination of subjects: Mathematics at 5 units +35; English, Physics, Chemistry, Biology, Arabic (for holders of an Arabic certificate), Literature, History and Bible at 5 units +25; English and Mathematics at 4 units +12.5; other listed subjects +20 at 5 units and +10 at 4 units.",
+      "source_url": "https://go.tau.ac.il/he/ba/how-to-calculate",
       "raw_snippet": "מקצועות מספר יחידות הלימוד בבחינה או בעבודת גמר בונוס מתמטיקה 5 35 אנגלית, פיזיקה, כימיה, ביולוגיה, ערבית (לבעלי תעודת בערבית), ספרות, היסטוריה, תנ\"ך 5 25 אנגלית ומתמטיקה 4 12.5 שאר המקצועות ברשימת המקצועות המזכים בבונוס* 5 20 4 10",
-      "fetched_at": "2026-08-26T22:35:21+00:00",
+      "fetched_at": "2026-12-23T00:15:00+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -327,9 +210,9 @@
     {
       "claim_id": "tau-best-average",
       "claim": "Tel Aviv University computes a best (optimal) average by omitting subjects: in its own worked example the straight average is 97.81 over 32 units and the adapted average is 108.39 over 23 units after omitting three subjects.",
-      "source_url": "https://go.tau.ac.il/b.a_direct/how-to-calculate",
+      "source_url": "https://go.tau.ac.il/he/ba/how-to-calculate",
       "raw_snippet": "ממוצע ציוניך בלי להשמיט אף אחד מהמקצועות הוא: 97.81 =3130/32 ממוצע הבגרות האופטימאלי הוא: 108.39=2493/23",
-      "fetched_at": "2026-08-26T22:35:21+00:00",
+      "fetched_at": "2026-12-23T00:15:00+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -339,9 +222,9 @@
     {
       "claim_id": "tau-formula-changes-yearly",
       "claim": "Tel Aviv University states that the weighting formula between the Bagrut average and the psychometric score may change from year to year, so no fixed national bagrut/psychometric split can be quoted.",
-      "source_url": "https://go.tau.ac.il/b.a_direct/how-to-calculate",
+      "source_url": "https://go.tau.ac.il/he/ba/how-to-calculate",
       "raw_snippet": "לתשומת לב - יתכנו שינויים בשיטת חישוב ממוצע הבגרות ובאופן חישוב ציוני ההתאמה מידי שנה.",
-      "fetched_at": "2026-08-26T22:35:21+00:00",
+      "fetched_at": "2026-12-23T00:15:00+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -355,7 +238,7 @@
       "claim": "At Tel Aviv University, from the tashpach registration season and as a two-year pilot, a candidate who sat the old three-domain format receives the higher of the three-domain weighted score and the two-domain (quantitative and verbal) weighted score; these are published to examinees from October 2026 in the NITE personal area. A candidate who sat both formats receives the highest of the three scores.",
       "source_url": "https://go.tau.ac.il/he/psychometric-test",
       "raw_snippet": "למועמדים שנבחנו במתכונת הבחינה הישנה (3 פרקים), ייבחר הציון הגבוה משני הציונים הבאים של מועד בחינה: • ציון משוקלל של שלושת פרקי הבחינה: כמותי מילולי ואנגלית • ציון משוקלל של שני פרקי הבחינה: הכמותי והמילולי ציונים אלה יפורסמו לנבחנים החל מאוקטובר 2026",
-      "fetched_at": "2026-08-26T22:35:21+00:00",
+      "fetched_at": "2026-12-23T00:15:02+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -368,7 +251,7 @@
       "claim": "A full Bagrut certificate requires a minimum of 21 study units and at least one subject at 5 study units; English at 5 units does not satisfy the enhanced-subject requirement.",
       "source_url": "https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/",
       "raw_snippet": "להגיע למינימום 21 יחידות לימוד",
-      "fetched_at": "2026-08-26T22:35:35+00:00",
+      "fetched_at": "2026-12-23T00:13:58+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -381,7 +264,7 @@
       "claim": "English at 5 study units does not satisfy the requirement to sit at least one enhanced (moogbar) subject.",
       "source_url": "https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/",
       "raw_snippet": "אנגלית ברמת 5 יחידות לימוד אינו עונה לדרישה של מקצוע מוגבר אחד לפחות",
-      "fetched_at": "2026-08-26T22:35:35+00:00",
+      "fetched_at": "2026-12-23T00:13:58+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -393,7 +276,7 @@
       "claim": "The Ministry defines a failing Bagrut grade as 45-54, so the passing grade is 55.",
       "source_url": "https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/",
       "raw_snippet": "ציון נכשל אחד (בין 45-54 נקודות)",
-      "fetched_at": "2026-08-26T22:35:35+00:00",
+      "fetched_at": "2026-12-23T00:13:58+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -402,22 +285,10 @@
     },
     {
       "claim_id": "amirnet-fees",
-      "claim": "The AMIRNET English test costs 315 NIS for standard registration and 142 NIS to change the test date.",
+      "claim": "The AMIRNET English test costs 315 NIS for standard registration; the published date-change fee is 142 NIS.",
       "source_url": "https://www.nite.org.il/other-tests/amirnet/",
       "raw_snippet": "מחיר בחינת אמירנט הרשמה רגילה 315 ₪ שינוי מועד הבחינה 142 ₪",
-      "fetched_at": "2026-08-26T22:36:30+00:00",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md",
-        "references/domain-checklist.md"
-      ]
-    },
-    {
-      "claim_id": "amirnet-scale-equivalence-institutions",
-      "claim": "AMIRNET scores are given on a 50-150 scale and are equivalent to AMIRAM and AMIR scores and to the English-domain score of the psychometric test. Each institution decides independently what the scores mean; they are generally used to determine whether an examinee must take English studies and at what level.",
-      "source_url": "https://www.nite.org.il/other-tests/amirnet/scores/significance/",
-      "raw_snippet": "הציונים בבחינה ניתנים בסולם של 50-150. הציונים שקולים לציוני אמיר\"ם ואמי\"ר ולציוני תחום האנגלית בבחינה הפסיכומטרית. כל מוסד ממוסדות הלימוד המשתמשים בבחינה קובע את החלטותיו באופן עצמאי",
-      "fetched_at": "2026-08-26T22:36:30+00:00",
+      "fetched_at": "2026-12-23T00:12:27+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -426,152 +297,75 @@
     },
     {
       "claim_id": "pet-date-change-18-percent",
-      "claim": "Changing the psychometric test date is free by telephone until a published cutoff; after that a handling fee of 18% of the exam fee applies, which is where the flat 120 NIS and 89 NIS figures come from.",
-      "source_url": "https://www.nite.org.il/changing-test-date/",
-      "raw_snippet": "לאחר תאריך זה שינוי מועד הבחינה יהיה כרוך בתשלום דמי טיפול של 18% מדמי הבחינה.",
-      "fetched_at": "2026-08-26T22:36:30+00:00",
+      "claim": "After registration closes, a psychometric date change is possible only from a week after the test, at 18% of the test fee.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/registration-procedures/",
+      "raw_snippet": "רק החל משבוע לאחר הבחינה",
+      "fetched_at": "2026-12-23T10:45:47Z",
       "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md"
-      ]
-    },
-    {
-      "claim_id": "pet-three-domain-weighting",
-      "claim": "In the outgoing multi-domain psychometric general score, the verbal-reasoning and quantitative-reasoning weights are each double the weight of the English score (the commonly cited 40/40/20).",
-      "source_url": "https://www.nite.org.il/psychometric-entrance-test/scores/calculation/",
-      "raw_snippet": "בציון הרב-תחומי משקל הציון בתחום החשיבה המילולית ומשקל הציון בתחום החשיבה הכמותית כפולים ממשקלו של הציון באנגלית.",
-      "fetched_at": "2026-08-26T22:36:30+00:00",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md"
-      ]
-    },
-    {
-      "claim_id": "pet-structure-weights-40-40-20",
-      "claim": "In the outgoing three-domain psychometric the Quantitative Reasoning and Verbal Reasoning domains each carry 40% of the general score and English 20%, because verbal and quantitative are each weighted double the English score. No Israeli university publishes a fixed 40% bagrut / 60% psychometric sekhem split; that figure is not sourceable and this skill states so explicitly.",
-      "source_url": "https://www.nite.org.il/psychometric-entrance-test/scores/calculation/",
-      "raw_snippet": "בציון הרב-תחומי משקל הציון בתחום החשיבה המילולית ומשקל הציון בתחום החשיבה הכמותית כפולים ממשקלו של הציון באנגלית.",
-      "fetched_at": "2026-08-26T22:36:47+00:00",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md"
-      ]
-    },
-    {
-      "claim_id": "bagrut-appeal-30-days",
-      "claim": "A grade appeal for a school student is possible up to 30 days from publication of the official grade; the scanned answer booklet may be requested before filing, and the grade may go up, stay the same, or go down.",
-      "source_url": "https://exams.education.gov.il/information-systems/appeal-to-grade/",
-      "raw_snippet": "ערעור על ציון מתאפשר עד 30 יום מפרסום הציון הרישמי באתר ובבתי הספר.",
-      "fetched_at": "2026-08-26T22:49:18+00:00",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md",
-        "references/domain-checklist.md"
+        "references/nite-tests-and-procedures.md"
       ]
     },
     {
       "claim_id": "bagrut-appeal-externs-21-days",
       "claim": "For external examinees the appeal must be filed within 21 days of publication of the grades; a request to view the scanned booklet in order to decide whether to appeal must be made within 10 days of publication, and the examinee then has up to 11 days from receiving it to file.",
-      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092025NEW.pdf",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
       "raw_snippet": "הגשת הערעור תהיה אפשרית עד 21 יום מתאריך פרסום הציונים באתר האינטרנט לאחר כל מועד בחינות. יש להקפיד במשלוח הערעורים בזמן. לאחר 21 יום לא תהיה אפשרות לערער על ציון.",
-      "fetched_at": "2026-08-26T22:49:18+00:00",
+      "fetched_at": "2026-12-23T00:13:18+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/domain-checklist.md"
       ],
       "verified_via": "pdf",
-      "verified_at": "2026-08-26T22:49:18+00:00"
+      "verified_at": "2026-12-23"
     },
     {
       "claim_id": "externs-registration-windows",
       "claim": "Opening an external-examinee file runs from 1 September to 20 November for the winter session and from 1 February to 20 March for the summer session. The minimum age to sit the Bagrut is 16 years and 2 months, and the applicant must reach 16 by the close of registration.",
-      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092025NEW.pdf",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
       "raw_snippet": "מועדי פתיחת תיק הנבחן: לבחינות במועד החורף: מ-1 בספטמבר ועד 20 בנובמבר לבחינות במועד הקיץ: מ-1 בפברואר ועד 20 במרס",
-      "fetched_at": "2026-08-26T22:49:18+00:00",
+      "fetched_at": "2026-12-23T00:13:18+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/domain-checklist.md"
       ],
       "verified_via": "pdf",
-      "verified_at": "2026-08-26T22:49:18+00:00"
+      "verified_at": "2026-12-23"
     },
     {
       "claim_id": "bagrut-chosem-grade-01-04",
       "claim": "A grade between 01 and 04 is a chosem (blocking) grade: it requires re-sitting the exam and is not included in the calculation of eligibility for the certificate. A student may still receive the certificate with one final grade between 45 and 54, provided it is not the weighted grade in the mother tongue.",
-      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092025NEW.pdf",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
       "raw_snippet": "קבלת ציון בין 04-01 נקודות (\"חסם\") מחייב בחינה חוזרת, ואין הוא נכלל בחישוב הזכאות לתעודה.",
-      "fetched_at": "2026-08-26T22:49:18+00:00",
+      "fetched_at": "2026-12-23T00:13:18+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/domain-checklist.md"
       ],
       "verified_via": "pdf",
-      "verified_at": "2026-08-26T22:49:18+00:00"
-    },
-    {
-      "claim_id": "tashpaz-winter-calendar",
-      "claim": "The Ministry of Education published a draft winter tashpaz (2027) Bagrut timetable dated 12/07/2026, expressly subject to change, running from 27 December 2026 to 4 February 2027.",
-      "source_url": "https://meyda.education.gov.il/files/Exams/LuachWinExams2027Tyota.pdf",
-      "raw_snippet": "טיוטה: 12/07/2026 לוח מועדי בחינות למועד חורף תשפ\"ז (2027)",
-      "fetched_at": "2026-08-26T22:49:18+00:00",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md",
-        "references/domain-checklist.md"
-      ],
-      "verified_via": "pdf",
-      "verified_at": "2026-08-26T22:49:18+00:00"
-    },
-    {
-      "claim_id": "tashpaz-summer-calendar-and-moed-bet",
-      "claim": "The draft summer tashpaz (2027) Bagrut timetable, dated 12/07/2026, runs from 25 April to 9 July 2027 and schedules moed bet on 5-8 July 2027 in mother tongue (Hebrew or Arabic), English (including the avatar spoken-English exam) and Mathematics only. The winter draft timetable contains no moed bet at all.",
-      "source_url": "https://meyda.education.gov.il/files/Exams/LuachSumExams2027Tyota.pdf",
-      "raw_snippet": "מועד ב' מועד ב' מועד ב' מועד ב' מתמטיקה אנגלית אנגלית אווטר שפת אם - עברית או ערבית",
-      "fetched_at": "2026-08-26T22:49:18+00:00",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md",
-        "references/domain-checklist.md"
-      ],
-      "verified_via": "pdf",
-      "verified_at": "2026-08-26T22:49:18+00:00"
-    },
-    {
-      "claim_id": "externs-no-magen-questionnaire-weights",
-      "claim": "External examinees have no magen: the externs regulations never use the term, and a subject grade is composed from the weights of the questionnaires sat (100% for a single paper, or splits such as 60%/40% or 50%/30%/20%). A blocking questionnaire must be passed at 55 or above to weight into the final subject grade. On a re-sit of the same questionnaire the highest score achieved is the one counted.",
-      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092025NEW.pdf",
-      "raw_snippet": "משקל בצירוף לציון סופי במקצוע סמל שאלון רמת יח\"ל המקצוע 100% 043381 3 ביולוגיה 1 60% 057381 5 גיאוגרפיה 40%",
-      "fetched_at": "2026-08-26T23:07:18+00:00",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md",
-        "references/domain-checklist.md"
-      ],
-      "verified_via": "pdf",
-      "verified_at": "2026-08-26T23:07:18+00:00"
+      "verified_at": "2026-12-23"
     },
     {
       "claim_id": "externs-resit-highest-score",
       "claim": "If an external examinee sits the same questionnaire more than once on different dates, the final grade includes the weighting of the highest score achieved on that questionnaire.",
-      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092025NEW.pdf",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
       "raw_snippet": "אם הנבחן חזר ונבחן באותו סמל שאלון יותר מפעם אחת במועדים שונים, יכלול הציון הסופי בריכוז הציונים את שקלול הציון הגבוה ביותר שהשיג באותו שאלון.",
-      "fetched_at": "2026-08-26T23:07:18+00:00",
+      "fetched_at": "2026-12-23T00:13:18+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
       ],
       "verified_via": "pdf",
-      "verified_at": "2026-08-26T23:07:18+00:00"
+      "verified_at": "2026-12-23"
     },
     {
       "claim_id": "social-involvement-certificate-condition",
       "claim": "Social involvement (meoravut chevratit) is a 180-hour programme spread over three years, recorded on the certificate as text with a code from 1 to 4 rather than as a grade. If code 1 (did not pass) is recorded, the student is not entitled to a Bagrut certificate.",
       "source_url": "https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/",
       "raw_snippet": "מעורבות חברתית (180 שעות) התוכנית מתפרסת על פני 3 שנים של למידה משמעותית ומעורבות פעילה",
-      "fetched_at": "2026-08-26T23:07:18+00:00",
+      "fetched_at": "2026-12-23T00:13:58+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -583,7 +377,7 @@
       "claim": "In social involvement there are four codes from 1 to 4, recorded as text on the certificate and not as a grade; if code 1 (did not pass) is selected the student is not entitled to a Bagrut certificate.",
       "source_url": "https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/",
       "raw_snippet": "במקצוע מעורבות חברתית ישנם 4 קודים מ-1 עד 4 ויירשם כמלל בתעודה ולא כציון. במידה ונבחר קוד 1 (לא עבר) - התלמיד אינו זכאי לתעודת בגרות.",
-      "fetched_at": "2026-08-26T23:07:18+00:00",
+      "fetched_at": "2026-12-23T00:13:58+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -595,7 +389,7 @@
       "claim": "Under the compensation rule (kelal ha-shipuy), a candidate is entitled to a Bagrut certificate with a final grade of 05 to 44 in ONE subject only, provided that grade is not in Hebrew for Jews / Arabic for the Arab sector / Arabic for the Druze sector, and provided the sum of the candidate's grades in two subjects at 3, 4 or 5 units reaches: 5+5 = 140, 5+4 = 144, 5+3 = 146, 4+4 = 146, 4+3 = 148, 3+3 = 150.",
       "source_url": "https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/",
       "raw_snippet": "5 יח\"ל + 5 יח\"ל סה\"כ הציונים הכולל 140 נקודות 5 יח\"ל + 4 יח\"ל סה\"כ הציונים הכולל 144 נקודות 5 יח\"ל + 3 יח\"ל סה\"כ הציונים הכולל 146 נקודות 4 יח\"ל + 4 יח\"ל סה\"כ הציונים הכולל 146 נקודות 4 יח\"ל + 3 יח\"ל סה\"כ הציונים הכולל 148 נקודות 3 יח\"ל + 3 יח\"ל סה\"כ הציונים הכולל 150 נקודות",
-      "fetched_at": "2026-08-26T23:17:08+00:00",
+      "fetched_at": "2026-12-23T00:13:58+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
@@ -606,11 +400,1339 @@
       "claim": "A student is entitled to a Bagrut certificate even with one failing grade (45-54), provided that failure is not in the mother-tongue subject (Hebrew for Jews, Arabic for the Arab and Druze sectors) and not in social involvement.",
       "source_url": "https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/",
       "raw_snippet": "תלמיד יהיה זכאי לתעודת בגרות, גם אם יופיע בה ציון נכשל אחד (בין 45-54 נקודות) ובלבד שהנכשל אינו במקצוע שפת אם (עברית או ערבית), ואינו ב\"מעורבות חברתית\"",
-      "fetched_at": "2026-08-26T23:17:08+00:00",
+      "fetched_at": "2026-12-23T00:13:58+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
       ]
+    },
+    {
+      "claim_id": "pet-two-domain-structure",
+      "claim": "From the December 2026 winter session the psychometric covers only verbal and quantitative reasoning; English is tested by AMIRNET alone.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/faqs/",
+      "raw_snippet": "החל ממועד חורף (דצמבר) 2026 הבחינה הפסיכומטרית כוללת שני תחומים בלבד: חשיבה מילולית וחשיבה כמותית. רמת הידע באנגלית נבדקת בבחינת אמירנט בלבד.",
+      "fetched_at": "2026-12-23T00:12:51+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/nite-tests-and-procedures.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "pet-two-domain-composition",
+      "claim": "The general two-domain score is on a 200-800 scale: 50% quantitative and 50% verbal. The verbal score is 25% writing task and 75% closed verbal sections.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/faqs/",
+      "raw_snippet": "הציון הדו-תחומי הוא בטווח של 800-200. הציון מורכב מהציון בחשיבה כמותית (50%) ומהציון בחשיבה מילולית (50%). הציון בחשיבה מילולית מורכב מהציון במטלת הכתיבה (25%) ומהציון בפרקי החשיבה המילולית הסגורים (75%).",
+      "fetched_at": "2026-12-23T00:12:51+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "pet-old-score-valid-7-years",
+      "claim": "Scores from the three-domain psychometric stay valid at least seven years from the test date; some institutions set a longer period.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/faqs/",
+      "raw_snippet": "הציונים שהושגו בבחינה הפסיכומטרית התלת-תחומית תקפים לשבע שנים לפחות מיום הבחינה. מוסדות לימוד אחדים אף קבעו שהציונים תקפים לזמן ארוך יותר.",
+      "fetched_at": "2026-12-23T00:12:51+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/nite-tests-and-procedures.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "pet-domain-and-general-scales",
+      "claim": "Each of the two domains is scored 50-150; each general psychometric score is 200-800.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/faqs/",
+      "raw_snippet": "סולם הציונים בכל אחד משני התחומים הוא מ-50 עד 150. 4) חישוב הציונים הפסיכומטריים הכלליים המתבססים על משקלות שונים של התחומים בבחינה. סולם הציונים בכל אחד מהציונים הפסיכומטריים הכלליים הוא מ-200 עד 800.",
+      "fetched_at": "2026-12-23T00:12:51+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pet-general-score-not-simple-average",
+      "claim": "The two-domain general score is not a simple average of the verbal and quantitative scores.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/faqs/",
+      "raw_snippet": "הציון הפסיכומטרי הדו-תחומי אינו מחושב כממוצע פשוט של ציוני החשיבה המילולית והחשיבה הכמותית, ואינו מתקבל מהשמטת תחום האנגלית מן הציון התלת-תחומי.",
+      "fetched_at": "2026-12-23T00:12:51+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pet-sessions-2027",
+      "claim": "Psychometric sessions with their registration close date (also the last date to request accommodations) and score forecast: 4,6.12.2026 (closed 14.10.2026, forecast 20.1.2027); 18-19.4.2027 (10.2.2027, 3.6.2027); 1.7.2027 (13.5.2027, 15.8.2027); 6-7.9.2027 in Hebrew and Arabic only (12.7.2027, 22.10.2027).",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/",
+      "raw_snippet": "4,6.12.2026 כ״ד, כ״ו כסלו תשפ״ז דרום, ירושלים, מרכז, צפון עברית, ערבית 14.10.2026 20.1.2027 18-19.4.2027 י״א-י״ב ניסן תשפ״ז אילת, דרום, ירושלים, מרכז, צפון עברית, ערבית, משולב /אנגלית, רוסית, צרפתית 10.2.2027 3.6.2027 1.7.2027 כ״ו סיוון תשפ״ז דרום, ירושלים, מרכז, צפון, אצבע הגליל עברית, ערבית, משולב/אנגלית, רוסית, צרפתית 13.5.2027 15.8.2027 6-7.9.2027 ד׳-ה׳ אלול תשפ״ז אילת, דרום, ירושלים, מרכז, צפון עברית, ערבית 12.7.2027 22.10.2027",
+      "fetched_at": "2026-12-23T00:12:13+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "pet-fees-two-domain",
+      "claim": "Two-domain psychometric fees: 495 NIS standard, 745 NIS late, 1,240 NIS on the test day, 90 NIS to change the date.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/",
+      "raw_snippet": "הרשמה רגילה 495 ₪ הרשמה מאוחרת * 745 ₪ הרשמה ביום הבחינה * 1240 ₪ שינוי מועד הבחינה 90 ₪",
+      "fetched_at": "2026-12-23T00:12:13+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/nite-tests-and-procedures.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "pet-late-registration-8-business-days",
+      "claim": "Late registration is possible up to 8 business days before the test, online only, announced on NITE's home page, if places remain, without a choice of region, and not for accommodated testing.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/registration-procedures/",
+      "raw_snippet": "ההרשמה המאוחרת מתבצעת באופן מקוון בלבד. פרטים על הרשמה מאוחרת יתפרסמו באתר שלנו בדף הבית, ואין צורך להתקשר למרכז הזימונים.",
+      "fetched_at": "2026-12-23T10:45:47Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/nite-tests-and-procedures.md"
+      ]
+    },
+    {
+      "claim_id": "pet-cancellation-charges",
+      "claim": "Cancelling a registration: no charge within 48 hours; 5% of the test fee within 14 days; 15% after 14 days and before registration closes; 30% after 14 days and after registration closes.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/faqs/",
+      "raw_snippet": "אם יתבצע ביטול הרשמה באזור האישי בתוך 48 שעות מההרשמה לא ייגבו מכם דמי טיפול. אם יתבצע ביטול הרשמה באזור האישי בתוך 14 יום מיום ההרשמה לבחינה ייגבו מכם דמי טיפול בשיעור של 5% מדמי הבחינה. אם יתבצע ביטול הרשמה באזור האישי לאחר 14 יום מיום ההרשמה ולפני יום סיום ההרשמה למועד שנרשמתם אליו, ייגבו מכם דמי טיפול בשיעור של 15% מדמי הבחינה. אם יתבצע ביטול הרשמה באזור האישי לאחר 14 יום מיום ההרשמה ואחרי יום סיום ההרשמה למועד שנרשמתם אליו, ייגבו מכם דמי טיפול בשיעור של 30% מדמי הבחינה.",
+      "fetched_at": "2026-12-23T00:12:51+00:00",
+      "appears_in": [
+        "references/nite-tests-and-procedures.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "pet-scores-automatic-institutions",
+      "claim": "Psychometric scores are passed automatically to Ben-Gurion, Bar-Ilan, Haifa, the Hebrew University, Tel Aviv, the Technion, Ariel and the Open University.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/scores/reporting-to-institutions/",
+      "raw_snippet": "לאוניברסיטת אריאל בשומרון, לאוניברסיטה הפתוחה וכן למוסדות הלימוד שסימנתם כשנרשמתם לבחינה",
+      "fetched_at": "2026-12-23T10:45:47Z",
+      "appears_in": [
+        "references/nite-tests-and-procedures.md"
+      ]
+    },
+    {
+      "claim_id": "amirnet-separate-registration",
+      "claim": "Registering for the psychometric does not register anyone for AMIRNET; both registrations are needed.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/faqs/",
+      "raw_snippet": "לא. ההרשמה אינה מתבצעת באופן אוטומטי. מי שנרשם לבחינה הפסיכומטרית הדו-תחומית ונדרש לבצע גם בחינת סיווג לרמות אנגלית (אמירנט), צריך להירשם גם לבחינה הפסיכומטרית כאן וגם לבחינת אמירנט כאן .",
+      "fetched_at": "2026-12-23T00:12:51+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ]
+    },
+    {
+      "claim_id": "amirnet-35-days-and-10-days",
+      "claim": "At least 35 days must pass between AMIRNET sittings, and results appear in the personal area within 10 days.",
+      "source_url": "https://www.nite.org.il/other-tests/amirnet/",
+      "raw_snippet": "יש להמתין 35 יום לפחות בין כל היבחנות בבחינת ידע באנגלית (אמירנט). ספירת הימים מתחילה ביום שאחרי הבחינה, והבחינה הבאה תתאפשר ביום ה-35 ואילך. נבחן שיירשם לבחינת אמירנט בתוך פחות מ-35 יום מאז היבחנותו הקודמת לא יורשה להיבחן, ויהיה עליו להעביר את הרשמתו למועד אחר, על בסיס מקום פנוי, באמצעות האזור האישי. שינוי מועד הבחינה או מקומה לאחר יום הבחינה כרוך בתשלום דמי טיפול בשיעור של כ-45% מדמי ההרשמה לבחינה. בתוך 10 ימים ממועד הבחינה",
+      "fetched_at": "2026-12-23T00:12:27+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "amirnet-scale-equivalence",
+      "claim": "AMIRNET is scored 50-150, equivalent to AMIRAM and AMIR scores and to the English-domain score of the psychometric. Each institution decides what the scores mean.",
+      "source_url": "https://www.nite.org.il/other-tests/amirnet/scores/significance/",
+      "raw_snippet": "הציונים בבחינה ניתנים בסולם של 50-150. הציונים שקולים לציוני אמיר\"ם ואמי\"ר ולציוני תחום האנגלית בבחינה הפסיכומטרית. כל מוסד ממוסדות הלימוד המשתמשים בבחינה קובע את החלטותיו באופן עצמאי על סמך ציוניהם של הנבחנים. לרוב הציונים משמשים כדי לקבוע אם הנבחנים יחויבו בלימודי אנגלית, ואם כן - באיזו רמה. במקצת המוסדות הציונים משמשים קריטריון קבלה ללימודים. החלטתו של מוסד לימוד כלשהו על סמך ציונו של נבחן, אינה בהכרח ההחלטה שמוסד אחר מקבל על סמך אותו ציון. הציונים בבחינה ניתנים בסולם של 50-150. הציונים שקולים לציוני אמיר\"ם ואמי\"ר ולציוני תחום האנגלית בבחינה הפסיכומטרית. שירותים מקוונים ביטול הרשמה הרשמה במרכזי הבחינות שינוי שיבוץ בקשה להעברת מועד העברת ציונים למוסדות ציונים הבחינה הפסיכומטרית",
+      "fetched_at": "2026-12-23T00:24:18+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "bagrut-humanities-schemes-tashpaz",
+      "claim": "From 2026-27 (תשפ\"ז) all humanities subjects are externally examined; the school chooses per study group the old scheme (70% external exam, 30% alternative assessment) or the new flexible scheme (35% external exam without an annual grade, two supervised online tasks 35%, alternative assessment 30%).",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HozerYearTashpaz2027.pdf",
+      "raw_snippet": "החל משנה\"ל תשפ\"ז ,כלל השכבות מחויבות לגשת לכל מקצועות ההומניסטיקה בהיבחנות חיצונית בלבד .בהתאם לכך ,על בית הספר לבחור עבור כל קבוצת לימוד בכל מקצוע את מתווה ההיבחנות :על פי המתווה הישן או על פי המתווה החדש (הבגרות הגמישה). מתווה ישן :בחינה חיצונית בהיקף 70%מהחומר. הערכה חלופית בהיקף 30%מהחומר. היבחנות חיצונית ראשונה שתאושר במתווה זה תתאפשר בחורף של כיתה י\"א. מתווה חדש :בחינה חיצונית בהיקף 35%מהחומר – בחינה ללא ציון שנתי. 2משימות מקוונות ומבוקרות בהיקף 35%מהחומר. הערכה חלופית בהיקף 30%מהחומר היבחנות",
+      "fetched_at": "2026-12-23T00:13:42+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/bagrut-subjects-and-units.md",
+        "references/domain-checklist.md",
+        "scripts/bagrut-calculator.py"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "bagrut-other-subjects-external-only",
+      "claim": "All other subjects (core and enhanced) are assessed externally only, and the reliefs of the previous year applied to תשפ\"ו only.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HozerYearTashpaz2027.pdf",
+      "raw_snippet": "יתר המקצועות (מקצועות ליבה והגבר) :יבוצעו באופן חיצוני בלבד. כלל ההקלות שניתנו בשנה שעברה במסגרת \"שאגת הארי\" ,היו נכונות לשנה\"ל תשפ\"ו בלבד ,ואינן חלות או ממשיכות בתשפ\"ז.",
+      "fetched_at": "2026-12-23T00:13:42+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "bagrut-flexible-1-unit-50-20-30",
+      "claim": "Flexible scheme in 1-unit subjects: external exam 50%, one supervised online task 20%, alternative assessment 30%.",
+      "source_url": "https://meyda.education.gov.il/files/Pop/0files/flexible-matriculation-program/hozer-mitve.pdf",
+      "raw_snippet": "מקצועות של 1יח\"ל (מחשבת ישראל דתי ,ספרות דתי מורשת דת אסלאם ,מורשת דרוזית ,דת נוצרית) היבחנות חיצונית – בהיקף 50% מתווה חדש משימה אחת מקוונת ומבוקרת – בהיקף 20% הערכה חלופית – בהיקף 30%",
+      "fetched_at": "2026-12-23T00:16:46+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md",
+        "scripts/bagrut-calculator.py"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "bagrut-magen-inside-external-part",
+      "claim": "The externally examined part of a subject is graded 70% exam and 30% school grade (magen). With alternative assessment at 30% of the subject this gives 0.7 x 0.7 = 49% exam, 0.7 x 0.3 = 21% magen and 30% alternative assessment.",
+      "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=285",
+      "raw_snippet": "70% ציון בחינה + 30% ציון בית-ספרי (\"ציון מגן\"/\"ציון הגשה\" / \"ציון מסכם\" )",
+      "fetched_at": "2026-12-23T00:14:05+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/bagrut-subjects-and-units.md",
+        "references/domain-checklist.md",
+        "scripts/bagrut-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "bagrut-appeal-21-working-days",
+      "claim": "A school student's appeal on an exam grade is possible up to 21 working days from publication of the grades; the scanned booklet may be requested first.",
+      "source_url": "https://exams.education.gov.il/information-systems/appeal-to-grade/",
+      "raw_snippet": "ניתן לבקש את סריקת המחברת, טרם הגשת הערעור. ערעור על ציון מתאפשר עד 21 ימי עבודה מפרסום הציונים שלאחר מועד הבחינות.",
+      "fetched_at": "2026-12-23T00:14:01+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "bagrut-appeal-conditions",
+      "claim": "The appeal is filed only through the Shilovit system within 21 working days, must explain a gap of at least 10 points from the teacher's assessment, is exceptional at 91 and above, may lower the grade, and is final.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HozerYearTashpaz2027.pdf",
+      "raw_snippet": "ערעור על ציון בחינה – ערעור יוגש באמצעות השילובית בלבד ,עד 21ימי עבודה מפרסום ציוני מועד הבחינות ,ללא צורך בצירוף מחברת .יש לנמק פער של לפחות 10נקודות בין ציון הבחינה להערכת המורה המקצועי .בציון 91ומעלה ניתן להגיש בקשה חריגה ,שתיבחן לגופה. לתשומת לבכם ,בעקבות הערעור הציון עשוי גם לרדת .הציון שייקבע בערעור הוא סופי ולא ניתן לערער עליו.",
+      "fetched_at": "2026-12-23T00:13:42+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "tashpaz-winter-calendar-final",
+      "claim": "The final winter תשפ\"ז Bagrut timetable is dated 14/9/2026. Exams start in the week of 27 December 2026 (the circular gives 28.12.2026) and most end by 4 February 2027; Hebrew for Arabs is in the week of 7 February (9.2.2027).",
+      "source_url": "https://meyda.education.gov.il/files/Exams/LuachWinExams2027Sofi.pdf",
+      "raw_snippet": "סופי14/9/2026 : לוח מועדי בחינות למועד חורף תשפ\"ז ()2027 שישי חמישי רביעי שלישי שני ראשון כ\"ב טבת 1 ,בינואר כ\"א טבת 31 ,בדצמבר כ' טבת 30 ,בדצמבר י\"ט טבת 29 ,בדצמבר י\"ח טבת 28 ,בדצמבר י\"ז טבת 27 ,בדצמבר מחשבת ישראל דתי",
+      "fetched_at": "2026-12-23T00:13:42+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "tashpaz-summer-calendar-draft",
+      "claim": "The summer תשפ\"ז Bagrut timetable is still a draft, dated 29/11/2026. The first exams are on 5.5.2027 and moed bet ends on 8.7.2027.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/LuachSumExams2027Tyota.pdf",
+      "raw_snippet": "טיוטה29/11/2026 : לוח מועדי בחינות למועד קיץ תשפ\"ז ()2027",
+      "fetched_at": "2026-12-23T00:13:42+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "tashpaz-moed-bet",
+      "claim": "Moed bet falls on 5-8 July 2027, in mother tongue, English and Mathematics.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/LuachSumExams2027Tyota.pdf",
+      "raw_snippet": "ד' בתמוז 9 ,ביולי ג' בתמוז 8 ,ביולי ב' בתמוז 7 ,ביולי א' בתמוז 6 ,ביולי ל' סיוון 5 ,ביולי כ\"ט סיוון 4 ,ביולי מועד ב' מועד ב' מועד ב' מועד ב' אנגלית אווטר שפת אם -עברית או מתמטיקה אנגלית מועד מיוחד ערבית",
+      "fetched_at": "2026-12-23T00:13:42+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "tau-semester-b-tashpaz",
+      "claim": "For semester B of תשפ\"ז TAU uses the three-domain psychometric; for those who sat in December 2026 only, that sitting's two-domain score. Two-domain scores from earlier sittings are not accepted for that semester.",
+      "source_url": "https://go.tau.ac.il/he/psychometric-test",
+      "raw_snippet": "הפסיכומטרי שיילקח לצורך חישוב ציון התאמה בסמסטר ב תשפ\"ז יבוצע במתכונת הנהוגה לשנה\"ל תשפ\"ז, על בסיס פסיכומטרי תלת תחומי . לנבחנים במועד דצמבר 2026 בלבד יחושב ציון ההתאמה על סמך הציון הדו-תחומי ממועד זה. מודגש בזאת כי ציונים דו-תחומיים ממועדים קודמים אינם קבילים לסמסטר זה.",
+      "fetched_at": "2026-12-23T00:15:02+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "tau-highest-score-and-formula",
+      "claim": "TAU multiplies the adapted average by 9.62 and subtracts 349.9, adds the psychometric score (the highest valid one), multiplies by 0.52 and subtracts 43.10. The average is capped at 117. Not relevant for medicine and management. Exact sciences and engineering add 10 points with 5-unit mathematics and physics at 55 or above.",
+      "source_url": "https://go.tau.ac.il/he/ba/how-to-calculate",
+      "raw_snippet": "הכפל את ממוצע הבגרות המותאם* שלך ב- 9.62 וחסר מהמכפלה 349.9 הוסף לערך שקיבלת (לאחר עיגול למספר עם שתי ספרות אחרי הנקודה) את ציונך בבחינה הפסיכומטרית. אם יש לך יותר מציון פסיכומטרי תקף אחד, יובא בחשבון לצורך חישוב ציון ההתאמה הציון הגבוה מבין הציונים התקפים. כפול את הסכום ב- 0.52 וחסר מהמכפלה 43.10 .** * השנה הוחלט שממוצע הבגרות המקסימלי יהיה 117. לכן אם ממוצע הבגרות שלך גבוה יותר, עליך לכפול את הערך 117 ב- 9.62 ולחסר מהמכפלה 349.9 . **ערכים אלה אינם רלוונטיים למועמדי הפקולטה לרפואה והפקולטה לניהול אם הינך מועמד לתכניות לימוד בפקולטה למדעים מדויקים ולפקולטה להנדסה, עליך להוסיף לציון ההתאמה שקיבלת, 10 נקודות בונוס, ובתנאי שנבחנת במתמטיקה ופיזיקה בתיכון ברמה של 5 י\"ל, וקיבלת ציון 55 לפחות.",
+      "fetched_at": "2026-12-23T00:15:00+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md",
+        "SKILL.md",
+        "SKILL_HE.md",
+        "scripts/bagrut-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "huji-requirements",
+      "claim": "HUJI: Bagrut eligibility is a necessary condition; the certificate needs at least 20 units, English at 4 units or more and mathematics at 3 or more.",
+      "source_url": "https://info.huji.ac.il/reception-components/Bagrut",
+      "raw_snippet": "1. התעודה חייבת לכלול 20 יחידות לימוד ( יח\"ל ) לפחות. 2. מקצועות החובה: מקצוע דרישה אנגלית* 4 יח\"ל לפחות מתמטיקה 3 יח\"ל לפחות 4 יח\"ל ומעלה בחלק מן החוגים",
+      "fetched_at": "2026-12-23T00:18:58+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "technion-other-subjects-and-list",
+      "claim": "Technion: other listed subjects earn 20 points at 5 units and 10 at 4 units; a subject not in its tables earns nothing. The list includes civics.",
+      "source_url": "https://admissions.technion.ac.il/calculation-of-the-median-grade/",
+      "raw_snippet": "כל מקצוע בטבלאות המופיעות בהמשך, ברמה של 5 יח\"ל יקבל 20 נקודות בונוס. כל מקצוע בטבלאות המופיעות בהמשך, ברמה של 4 יח\"ל יקבל 10 נקודות בונוס. מקצוע שאינו מופיע בטבלאות לא יקבל בונוס!",
+      "fetched_at": "2026-12-23T00:18:58+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md",
+        "SKILL.md",
+        "SKILL_HE.md",
+        "scripts/bagrut-calculator.py"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "technion-combination-text-30",
+      "claim": "The Technion gives an enlarged bonus of 30 for each subject in the science/technology combination: 5-unit mathematics plus two 5-unit sciences, or one science and one recognised technological subject.",
+      "source_url": "https://admissions.technion.ac.il/calculation-of-the-median-grade/",
+      "raw_snippet": "בונוס למצרף מקצועות (תעודה מדעית/טכנולוגית איכותית) - מועמדים בעלי תעודת בגרות אשר למדו מתמטיקה ברמה של 5 יח\"ל ובנוסף שני מקצועות מדעיים ברמה של 5 יח\"ל או לחילופין מקצוע מדעי אחד ומקצוע טכנולוגי ושניהם ברמה של 5 יח\"ל יקבלו בונוס מוגדל של 30 נקודות עבור כל אחד מהמקצועות הללו.",
+      "fetched_at": "2026-12-23T00:18:58+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "externs-questionnaire-weights",
+      "claim": "External examinees' subject grade is built from the weights of the questionnaires they sit (for example 70/30 in Bible, literature and history; 25/35/40 in 3-unit mathematics), with no school grade.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
+      "raw_snippet": "משקל בצירוף לציון סופי במקצוע סמל שאלון רמת יח\"ל המקצוע 70% 1261 2 תנ\"ך כללי 30% 1262 70% 11281או ( 11241מותאם) 2 עברית 30% 11282 70% 8281 2 ספרות כללי 30% 8282 70% 22261 2 היסטוריה כללי 30% 22262 80% 34281 אזרחות 1 2 20% 34282 או 70% 34271 אזרחות – 2 30% 34262 תכ\"ל חדשה 25% 35172 35% 35371 3 מתמטיקה 40% 35372",
+      "fetched_at": "2026-12-23T00:13:18+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "externs-questionnaire-weights-electives",
+      "claim": "Extern elective weights, for example one 100% questionnaire in 3-unit biology and 60%/40% in 5-unit geography.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
+      "raw_snippet": "100% 43381 3 ביולוגיה 2 60% 57381 5 גיאוגרפיה 40% 57282",
+      "fetched_at": "2026-12-23T00:13:18+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "bagrut-several-questionnaires",
+      "claim": "Mathematics, English and physics have more than one external exam event for the whole population; so do Bible and oral law in state-religious schools, and Hebrew for Arabs and Druze.",
+      "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=285",
+      "raw_snippet": "במקצועות שלהלן מתקיים יותר מאירוע חיצוני אחד: במתמטיקה, באנגלית ובפיזיקה לכלל האוכלוסייה ; בתנ\"ך ובתושב\"ע לבתי הספר הממ\"ד ; בעברית לערבים ובעברית לדרוזים.",
+      "fetched_at": "2026-12-23T00:14:05Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/bagrut-subjects-and-units.md",
+        "references/domain-checklist.md",
+        "scripts/bagrut-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "bagrut-winter-scope",
+      "claim": "Winter offers compulsory subjects only, at the minimum study level, except English and Mathematics.",
+      "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=285",
+      "raw_snippet": "במועד החורף מתקיימות בחינות בגרות במקצועות החובה בלבד, ברמת הלימוד המינימלית, למעט אנגלית ומתמטיקה.",
+      "fetched_at": "2026-12-23T00:14:05Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "bagrut-sector-state",
+      "claim": "Compulsory subjects by sector: state-religious schools add oral law and combine literature with Jewish thought.",
+      "source_url": "https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/",
+      "raw_snippet": "חינוך ממלכתי דתי תנ\"ך - 3 יחידות לימוד ספרות ו מחשבת ישראל - 2 יחידות לימוד היסטוריה - 2 יחידות לימוד תלמוד ותורה שבעל-פה - 3 יחידות לימוד עברית - 2 יחידות לימוד אזרחות - 2 יחידות לימוד מתמטיקה - 3 יחידות לימוד אנגלית - 3 יחידות לימוד סך הכל 20 יחידות לימוד",
+      "fetched_at": "2026-12-23T00:13:58Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/bagrut-subjects-and-units.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "bagrut-sector-arab-druze",
+      "claim": "Compulsory subjects in Druze education: Arabic 3, Hebrew 3, history 2, Druze heritage 1, civics 2, mathematics 3, English 3, 17 units in total.",
+      "source_url": "https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/",
+      "raw_snippet": "חינוך דרוזי ערבית - 3 יחידות לימוד עברית - 3 יחידות לימוד היסטוריה - 2 יחידות לימוד תרבות ומורשת דרוזית - 1 יחידות לימוד אזרחות - 2 יחידות לימוד מתמטיקה - 3 יחידות לימוד אנגלית - 3 יחידות לימוד סך הכל 17 יחידות לימוד",
+      "fetched_at": "2026-12-23T00:13:58Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/bagrut-subjects-and-units.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "bagrut-sector-charedi",
+      "claim": "Compulsory subjects in charedi (atzmai) education: Bible 3, Judaism 3 and the rest, 20 units in total.",
+      "source_url": "https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/",
+      "raw_snippet": "(חרדי) תנ\"ך - 3 יחידות לימוד יהדות - 3 יחידות לימוד או תורה שבעל פה או תלמוד היסטוריה - 2 יחידות לימוד עברית - 2 יחידות לימוד ספרות - 2 יחידות לימוד אזרחות - 2 יחידות לימוד מתמטיקה - 3 יחידות לימוד אנגלית - 3 יחידות לימוד סך הכל - 20 יחידות לימוד",
+      "fetched_at": "2026-12-23T00:13:58Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/bagrut-subjects-and-units.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "bagrut-intro-sciences-exemption",
+      "claim": "Exemption from introduction to sciences in the academic track: two different 5-unit science subjects.",
+      "source_url": "https://exams.education.gov.il/certificates/eligibility-for-matriculation-certificate/",
+      "raw_snippet": "פטור ממבוא למדעים בנתיב העיוני - תלמיד אשר נבחן בשני במקצועות מדעיים שונים ברמת 5 יחידות לימוד (פיזיקה , ביולוגיה , כימיה, מוט\"ל, מדעי המחשב)",
+      "fetched_at": "2026-12-23T00:13:58Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/bagrut-subjects-and-units.md"
+      ]
+    },
+    {
+      "claim_id": "bagrut-english-booklet-weights",
+      "claim": "The Ministry's 5-point English assessment handbook gives module weights 27%, 26% (literature, school internal, annual grade 100%), 27% and 20% oral; external modules are 70% exam and 30% annual grade. The handbook text is dated December 2020.",
+      "source_url": "https://meyda.education.gov.il/files/pop/0files/english/Chativa-Elyona/Bagrut/updates/5pointsbooklet2025.pdf",
+      "raw_snippet": "Percentage of 27% 26% 27% final grade 20% Bagrut exam Bagrut exam 70% School internal Bagrut exam 70% and annual Annual grade Bagrut exam 70% grade (shnati) grade 100% Annual grade 30%",
+      "fetched_at": "2026-12-23T00:33:31Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "school-accommodation-deadlines-summer",
+      "claim": "For summer תשפ\"ז exceptions-committee requests run 1.12.2026 to 15.3.2027.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HozerYearTashpaz2027.pdf",
+      "raw_snippet": "עבור מועד חורף 15.11.2026 – 6.9.2026 יום שלישי ,כ\"א בכסלו תשפ\"ז – יום שני ו' באדר ב' תשפ\"ז, עבור מועד קיץ 15.3.2027 – 1.12.2026",
+      "fetched_at": "2026-12-23T00:13:42Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "school-accommodation-reporting-summer",
+      "claim": "For summer תשפ\"ז the school reports accommodations from 6.12.2026 to 13.4.2027.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HozerYearTashpaz2027.pdf",
+      "raw_snippet": "עבור מועד קיץ 13.4.2027 – 6.12.2026",
+      "fetched_at": "2026-12-23T00:13:42Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "improvement-disqualification",
+      "claim": "A student disqualified in an exam taken to improve a grade also loses the earlier grades in the same questionnaire.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HozerYearTashpaz2027.pdf",
+      "raw_snippet": "תלמיד שייפסל בבחינה שניגש אליה לצורך שיפור ציון ,יבוטלו גם ציוניו הקודמים באותו שאלון.",
+      "fetched_at": "2026-12-23T00:13:42Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "externs-22-units",
+      "claim": "External examinees on the charedi track need at least 22 units; the state-religious track states the same.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
+      "raw_snippet": "לצבור בכל הבחינות סך של 22יחידות לימוד לפחות",
+      "fetched_at": "2026-12-23T00:13:42Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/bagrut-subjects-and-units.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "externs-accommodations-realise-14-days",
+      "claim": "After a first approval of accommodations such as a scribe, oral exam or reader needed for the coming session, realise them online at once and within 14 days of the committee decision.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
+      "raw_snippet": "ובכוונתו לממשן במועד הקרוב ,עליו לבצע מימוש באופן מיידי באמצעות המערכת הייעודית באתר האינטרנט של אגף הבחינות ועד ל 14-יום מיום קבלת החלטת הוועדה",
+      "fetched_at": "2026-12-23T00:13:42Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "externs-accommodations-realise-every-session",
+      "claim": "External examinees must realise accommodations online before every session: by 20 November for winter and 20 March for summer.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
+      "raw_snippet": "2.2.2על הנבחן לבצע מימוש התאמות באמצעות המערכת הייעודית באתר האינטרנט ,לפני כל מועד בחינה ועד לסיום תוקף ההתאמות :למועד חורף עד 20לנובמבר ולמועד קיץ עד 20למרץ",
+      "fetched_at": "2026-12-23T00:13:42Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "externs-accommodations-until-25",
+      "claim": "Accommodations approved at school continue until the end of the school year in which the examinee turns 25.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
+      "raw_snippet": "נבחן אשר אושרו לו התאמות במהלך לימודיו בבית הספר התיכון ועבר למערכת הבחינות האקסטרנית, ימשיך לקבל אותן התאמות בדרכי ההיבחנות לצורך השלמת בחינותיו האקסטרניות ,באותם מקצועות שבהם אושרו לו ההתאמות ,ובתנאי שבית-הספר דיווח עליהן במערכות הקיימות במשרד החינוך .בקשה להעברת ההתאמות שאושרו בעבר אל המערכת האקסטרנית מותנה במילוי טופס על ידי הנבחן בכתב ידו (הטופס בנספח המצורף למסמך זה) .אישור זה יהיה תקף עד סוף שנה\"ל שבו ימלאו לנבחן 25שנים",
+      "fetched_at": "2026-12-23T00:13:42Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "externs-check-school-first",
+      "claim": "The regulations recommend that a former school student check the internal second-chance (נבחן משנה) route before moving to the extern system.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
+      "raw_snippet": "מומלץ שתלמיד שנבחן בעבר בבית-ספר אינטרני יבדוק את האפשרות להיבחן כנבחן משנה אינטרני • בבית-ספרו לפני שיחליט על מעבר למערכת האקסטרנית",
+      "fetched_at": "2026-12-23T00:13:42Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "externs-maths-5-weights",
+      "claim": "External examinees' 5-unit mathematics weights: 60% (35571) and 40% (35572).",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
+      "raw_snippet": "60% 35571 5 מתמטיקה 40% 35572",
+      "fetched_at": "2026-12-23T00:13:42Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/bagrut-subjects-and-units.md",
+        "scripts/bagrut-calculator.py"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "externs-late-registration-winter",
+      "claim": "Late registration for winter תשפ\"ז is for holders of an open extern file only, on the Sunday the Ministry lists per subject, 08:00-15:00.",
+      "source_url": "https://exams.education.gov.il/externs/late-moed-winter/",
+      "raw_snippet": "רישום מאוחר (מרב\"ג): לנבחנים בעלי תיק אקסטרני פתוח בלבד, המעוניינים להירשם ברישום מאוחר, יתקיים רישום מרב\"ג (מרכז בחינה גמיש) בכל יום ראשון שבו מתקיימות הבחינות של אותו השבוע בין השעות 8 בבוקר ועד ל-15:00",
+      "fetched_at": "2026-12-23T10:45:47Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ]
+    },
+    {
+      "claim_id": "externs-late-registration-dates",
+      "claim": "Late registration Sundays start on 27.12.2026; the last listed is 7.2.2027.",
+      "source_url": "https://exams.education.gov.il/externs/late-moed-winter/",
+      "raw_snippet": "ביום ראשון, בתאריך 27.12.2026 מתקיים רישום לבחינות במחשבת ישראל דתי. ביום ראשון, בתאריך 3.1.2027 מתקיים רישום לבחינות בעברית ליהודים. ביום ראשון, בתאריך 10.1.2027 מתקיים רישום לבחינות במתמטיקה, בתושבע\"פ דתי ובמורשת הדרוזית. ביום ראשון, 17.1.2027 מתקיים רישום לבחינות באזרחות, באנגלית ובעברית לדרוזים. ביום ראשון, 24.1.2027 מתקיים רישום לבחינות בתנ\"ך, במורשות דת האיסלאם ונוצרית, בערבית-לשון לערבים ובערבית לדרוזים (לשון). ביום ראשון, 31.1.2027 מתקיים רישום לבחינות בהיסטוריה, בספרות ליהודים, ובערבית-ספרות לערבים ולדרוזים. ביום ראשון, 7.2.2027 מתקיים רישום לבחינות בעברית לערבים",
+      "fetched_at": "2026-12-23T00:38:41Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ]
+    },
+    {
+      "claim_id": "externs-late-no-accommodations",
+      "claim": "Late registrants cannot realise accommodations.",
+      "source_url": "https://exams.education.gov.il/externs/late-moed-winter/",
+      "raw_snippet": "נבחנים הנרשמים ברישום המאוחר (מרב\"ג), אינם זכאים לממש התאמות בדרכי היבחנות",
+      "fetched_at": "2026-12-23T00:38:41Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ]
+    },
+    {
+      "claim_id": "reservists-winter-eligibility",
+      "claim": "Winter תשפ\"ז reservist reliefs: combat certificate and at least 90 consecutive reserve days ending on or after 10.12.2026.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HakalotExamsForReserveSoldierWin2027.pdf",
+      "raw_snippet": "חייל בעל תעודת לוחם. • חייל אשר שירת במילואים במשך 90ימים רצופים לפחות ,ובלבד שמועד סיום שירות המילואים חל ביום • 10.12.2026או לאחריו",
+      "fetched_at": "2026-12-23T00:38:46Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "reservists-winter-reliefs",
+      "claim": "Reliefs: an adapted paper where one exists, otherwise 10% added to the exam score (5% where a committee already approved an adapted paper), and 25% extra time.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HakalotExamsForReserveSoldierWin2027.pdf",
+      "raw_snippet": "בחינה מותאמת במקצועות שבהם קיימים שאלונים מותאמים. • תוספת של 10%לציון הבחינה במקצועות שבהם לא קיימים שאלונים מותאמים( .נבחן הזכאי לבחינה מותאמת • מכוח החלטת ועדה יהיה זכאי לתוספת של 5%בלבד). תוספת זמן בשיעור של 25%ממשך הבחינה",
+      "fetched_at": "2026-12-23T00:38:46Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "reservists-winter-deadline",
+      "claim": "The request must be filed up to a week before the exam.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HakalotExamsForReserveSoldierWin2027.pdf",
+      "raw_snippet": "את הבקשה יש להגיש עד שבוע לפני מועד הבחינה שבה הנבחן עתיד להיבחן",
+      "fetched_at": "2026-12-23T00:38:46Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "technion-sekhem-formula",
+      "claim": "Technion sekhem for all tracks except architecture and landscape architecture: S = 0.5*D + 0.075*P - 19.",
+      "source_url": "https://admissions.technion.ac.il/summary-score-calculation-table/",
+      "raw_snippet": "נוסחת חישוב הסכם לכל המסלולים* Expand *פרט לארכיטקטורה ואדריכלות נוף. נוסחת חישוב הסכם- S (בהנחה שהציון הפסיכומטרי P הוא 670): S=0.5*D+0.075*P-19",
+      "fetched_at": "2026-12-23T00:34:25Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "technion-average-cap-119",
+      "claim": "The Technion caps the best average at 119.",
+      "source_url": "https://admissions.technion.ac.il/summary-score-calculation-table/",
+      "raw_snippet": "בטכניון ממוצע הבגרות המקסימלי הנלקח בחשבון בשיטה החדשה הוא 119. כל ציון הגבוה מ-119 יחושב כ-119",
+      "fetched_at": "2026-12-23T00:34:25Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "technion-thresholds-estimated",
+      "claim": "The admission sekhem thresholds the Technion publishes are estimates that change during the process.",
+      "source_url": "https://admissions.technion.ac.il/sechem-for-admission/sekem/",
+      "raw_snippet": "סכמי הקבלה המפורסמים באתר זה הינם סכמי קבלה משוערים בלבד",
+      "fetched_at": "2026-12-23T00:40:17Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "technion-psychometric-three-part",
+      "claim": "The Technion computes a three-part psychometric score: verbal x 0.4, quantitative x 0.4, English x 0.2.",
+      "source_url": "https://admissions.technion.ac.il/2026/10/11/עדכון-על-שינוי-הבחינה-הפסיכומטרית/",
+      "raw_snippet": "ממוצע משוקלל = (ציון מילולי × 0.4) + (ציון כמותי × 0.4) + (ציון אנגלית × 0.2)",
+      "fetched_at": "2026-12-23T00:32:29Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "technion-english-threshold",
+      "claim": "Technion English threshold for admission: at least 104, and 120 in the medical tracks; applies from registration for spring תשפ\"ז.",
+      "source_url": "https://admissions.technion.ac.il/2026/10/11/עדכון-על-שינוי-הבחינה-הפסיכומטרית/",
+      "raw_snippet": "דרישת הסף באנגלית לצורך קבלה נותרת בעינה: ציון 104 לפחות, ובמסלולי הרפואה - ציון 120 לפחות. מדיניות זו תיושם החל מההרשמה ללימודי אביב תשפ״ז",
+      "fetched_at": "2026-12-23T00:32:29Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "technion-english-score-validity",
+      "claim": "The Technion accepts an English score from an earlier psychometric or from AMIR/AMIRNET, valid for up to ten years.",
+      "source_url": "https://admissions.technion.ac.il/2026/10/11/עדכון-על-שינוי-הבחינה-הפסיכומטרית/",
+      "raw_snippet": "ציון תקף יכול להיות ציון בפרק האנגלית מבחינה פסיכומטרית קודמת או מבחינת אמיר/אמירנט. תוקף הציון הוא עד עשר שנים ממועד הבחינה. מועמדים שאין להם ציון אנגלית תקף יידרשו להיבחן בבחינת האנגלית החדשה",
+      "fetched_at": "2026-12-23T00:32:29Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "technion-highest-scores",
+      "claim": "The Technion uses the highest valid two-domain score and the highest valid English score.",
+      "source_url": "https://admissions.technion.ac.il/2026/10/11/עדכון-על-שינוי-הבחינה-הפסיכומטרית/",
+      "raw_snippet": "הטכניון ישקלל את הציון הדו־תחומי הגבוה ביותר ואת ציון האנגלית הגבוה ביותר של המועמד, מתוך ציונים תקפים",
+      "fetched_at": "2026-12-23T00:32:29Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "technion-reservists-60-days",
+      "claim": "Technion reservist track: 60 or more days since 1.1.2026.",
+      "source_url": "https://admissions.technion.ac.il/due-to-war-procedures-registration/",
+      "raw_snippet": "שירתו במילואים במשך 60 ימים או יותר החל מתאריך 1.1.2026 ועד ליום הגשת הבקשה",
+      "fetched_at": "2026-12-23T00:34:30Z",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "technion-reservists-2-points",
+      "claim": "Technion reservist track: admission with a sekhem up to 2 points below the threshold.",
+      "source_url": "https://admissions.technion.ac.il/due-to-war-procedures-registration/",
+      "raw_snippet": "קבלה לכל המסלולים, עם סכם הנמוך עד 2 נקודות מסף הקבלה למסלול",
+      "fetched_at": "2026-12-23T00:34:30Z",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "technion-reservists-dates",
+      "claim": "Technion reservist requests run from 1.11.2026 to 31.1.2027.",
+      "source_url": "https://admissions.technion.ac.il/due-to-war-procedures-registration/",
+      "raw_snippet": "1.11.2026 ועד 31.1.2027",
+      "fetched_at": "2026-12-23T00:34:30Z",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "nite-statistics-published",
+      "claim": "NITE publishes yearly frequencies, means and standard deviations of psychometric scores.",
+      "source_url": "https://www.nite.org.il/research-and-publications/statistical-data/",
+      "raw_snippet": "בניתוחים שלהלן מוצגים סטטיסטים שנתיים ורב-שנתיים פשוטים (שכיחויות, ממוצעים וסטיות תקן) של הציונים בבחינה הפסיכומטרית, בבחינות הידע באנגלית ובבחינות הידע בעברית",
+      "fetched_at": "2026-12-23T00:38:44Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "nite-2025-mean-sd",
+      "claim": "NITE 2025 report, all examinees (67,194): mean 553.8, standard deviation 100.4, on the old three-domain test.",
+      "source_url": "https://www.nite.org.il/wp-content/uploads/2026/03/graphs-2025.pdf",
+      "raw_snippet": "100.4 553.8 100.0 67,194 כולם",
+      "fetched_at": "2026-12-23T00:32:49Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "tashpaz-winter-start",
+      "claim": "Winter תשפ\"ז exams start on Monday 28 December 2026.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HozerYearTashpaz2027.pdf",
+      "raw_snippet": "מועד חורף תשפ\"ז ( )2027יחל ביום שני ,י\"ח בטבת תשפ\"ז 28 ,בדצמבר ,2026ויימשך עד ליום חמישי ,כ\"ז בשבט תשפ\"ז 4 ,בפברואר",
+      "fetched_at": "2026-12-23T00:13:42Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "nite-dates-and-prices-page",
+      "claim": "NITE's dates-and-prices page lists the 18-19.4.2027 psychometric session: registration and accommodations close 10.2.2027, score forecast 3.6.2027, 495 NIS.",
+      "source_url": "https://www.nite.org.il/test-dates-and-prices/",
+      "raw_snippet": "18-19.4.2027 י״א-י״ב ניסן תשפ״ז אילת, דרום, ירושלים, מרכז, צפון עברית, ערבית, משולב /אנגלית, רוסית, צרפתית 10.2.2027 10.2.2027 3.6.2027 ₪ 495",
+      "fetched_at": "2026-12-23T00:46:30Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ]
+    },
+    {
+      "claim_id": "kolzchut-bagrut-portal",
+      "claim": "Kol Zchut's Bagrut portal lists the rights topics: grade improvement and special sessions, appeals and accommodations.",
+      "source_url": "https://www.kolzchut.org.il/he/בחינות_בגרות",
+      "raw_snippet": "שיפור ציוני בגרות ומועד בגרות מיוחד בתוכנית סמסטר קיץ תלמידים ששפת אמם אינה עברית התאמות בבחינות הבגרות לתלמידים עולים",
+      "fetched_at": "2026-12-23T00:46:32Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "kolzchut-oleh-points",
+      "claim": "Kol Zchut: the points bonus is for regular external written papers, not for internal exams, oleh papers, bilingual papers or oral papers.",
+      "source_url": "https://www.kolzchut.org.il/he/התאמות_בבחינות_הבגרות_לתלמידים_עולים",
+      "raw_snippet": "תינתן תוספת נקודות לציון, כפי שמפורט בהמשך. לא תינתן תוספת ניקוד לתלמידים שנבחנים בבחינה פנימית, בשאלוני עולה חדש, בשאלונים דו-לשוניים או בשאלונים בעל-פה",
+      "fetched_at": "2026-12-23T00:46:34Z",
+      "appears_in": [
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "tau-reservists-track",
+      "claim": "TAU has a special admission track for reservists who served 60 days or more from October 2025.",
+      "source_url": "https://go.tau.ac.il/he/node/29623",
+      "raw_snippet": "הזכאות תינתן למשרתי מילואים אשר שירתו 60 יום ומעלה מאוקטובר 2025",
+      "fetched_at": "2026-12-23T00:43:23Z",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ]
+    },
+    {
+      "claim_id": "bagrut-english-3point-booklet",
+      "claim": "The Ministry's 3-point English handbook.",
+      "source_url": "https://meyda.education.gov.il/files/pop/0files/english/Chativa-Elyona/Bagrut/updates/3pointsbooklet2025.pdf",
+      "raw_snippet": "Percentage of final 27% 26% 27% 20% grade BOOST exam: Bagrut exam and Bagrut exam 70% School internal Bagrut exam 70% 70% External annual grade Annual grade 30%",
+      "fetched_at": "2026-12-23T00:33:32Z",
+      "appears_in": [
+        "references/bagrut-subjects-and-units.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "school-order-window-summer-2027",
+      "claim": "Schools order summer 2027 papers from 13.12.2026 to 1.2.2027.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HozerYearTashpaz2027.pdf",
+      "raw_snippet": "יום ראשון ,ג' בטבת תשפ\"ז – יום שני ,כ\"ד בשבט תשפ\"ז, עבור מועד קיץ 1.2.2027 – 13.12.2026",
+      "fetched_at": "2026-12-23T00:13:42+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "grade-10-district-committee",
+      "claim": "Accommodation requests for grade 10 students go to a district committee, on dates in a separate circular.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HozerYearTashpaz2027.pdf",
+      "raw_snippet": ".3להזכירכם :הגשת בקשות להתאמות עבור תלמידי שכבת י' – ועדות מחוזיות בכל הנוגע להגשת בקשות להתאמות לועדה מחוזית עבור תלמידי שכבת י' למועד קיץ תשפ\"ז ,באחריות בית הספר להתעדכן בחוזר הנהלים המפורסם על ידי האגף לתלמידים בעלי לקויות למידה",
+      "fetched_at": "2026-12-23T00:13:42+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "exceptions-committee-scope",
+      "claim": "The exceptions-committee window covers medical or mental-health requests and diagnoses for graduates.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HozerYearTashpaz2027.pdf",
+      "raw_snippet": ".1בקשות על רקע רפואי /נפשי והגשת אבחונים עבור נבחני משנה",
+      "fetched_at": "2026-12-23T00:13:42+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "charedi-extern-summer-only",
+      "claim": "On the special charedi extern track compulsory and elective subjects are held in summer only, except English and mathematics.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
+      "raw_snippet": "ד .הבהרה :מקצועות החובה והבחירה במתכונת זו מתקיימים במועד קיץ בלבד (למעט אנגלית ומתמטיקה)",
+      "fetched_at": "2026-12-23T00:13:18+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "subjects-with-several-papers-by-sector",
+      "claim": "Subjects with more than one external paper: mathematics, English and physics for everyone; Bible and oral law in state-religious schools; Hebrew in Arab and Druze schools.",
+      "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=285",
+      "raw_snippet": "עם זאת, במקצועות שלהלן מתקיים יותר מאירוע חיצוני אחד: במתמטיקה, באנגלית ובפיזיקה לכלל האוכלוסייה ; בתנ\"ך ובתושב\"ע לבתי הספר הממ\"ד ; בעברית לערבים ובעברית לדרוזים",
+      "fetched_at": "2026-12-23T00:14:05+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "scripts/bagrut-calculator.py"
+      ],
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "amirnet-date-change",
+      "claim": "An AMIRNET date or place change is free until two working days before the test; after the test day it costs about 45% of the fee.",
+      "source_url": "https://www.nite.org.il/registration-changes/",
+      "raw_snippet": "אפשר לשנות את מועדה של בחינה שנרשמתם אליה או את מקומה באזור האישי עד שני ימי עבודה לפני הבחינה, ללא תשלום ועל בסיס מקום פנוי",
+      "fetched_at": "2026-12-23T00:55:31Z",
+      "appears_in": [
+        "references/university-admission-guide.md",
+        "references/nite-tests-and-procedures.md"
+      ],
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "amirnet-change-after-test-day",
+      "claim": "A change after the test day costs about 45% of the fee.",
+      "source_url": "https://www.nite.org.il/registration-changes/",
+      "raw_snippet": "שינוי מועד הבחינה או מקומה לאחר יום הבחינה כרוך בדמי טיפול בשיעור של כ-45% מדמי הבחינה ביום הבקשה",
+      "fetched_at": "2026-12-23T00:55:31Z",
+      "appears_in": [
+        "references/university-admission-guide.md",
+        "references/nite-tests-and-procedures.md"
+      ],
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "amirnet-cancellation",
+      "claim": "Cancelling AMIRNET costs nothing within 48 hours, about 5% within 14 days, about 30% after 14 days and about 45% after the test day.",
+      "source_url": "https://www.nite.org.il/registration-changes/",
+      "raw_snippet": "אם תיקלט בקשת הביטול תוך 48 שעות מרגע ההרשמה ועד שני ימי עבודה לפני הבחינה, תקבלו החזר מלא של דמי הבחינה; אם תיקלט בקשת הביטול תוך 14-2 יום מיום ההרשמה ועד שני ימי עבודה לפני הבחינה, ייגבו מכם דמי טיפול בשיעור של כ-5% מדמי הבחינה; אם תיקלט בקשת הביטול יותר מ-14 יום לאחר יום ההרשמה ועד שני ימי עבודה לפני הבחינה, ייגבו מכם דמי טיפול בשיעור של כ-30% מדמי הבחינה; אם תיקלט בקשת הביטול לאחר יום הבחינה, ייגבו מכם דמי טיפול בשיעור של כ-45% מדמי הבחינה",
+      "fetched_at": "2026-12-23T00:55:31Z",
+      "appears_in": [
+        "references/nite-tests-and-procedures.md"
+      ],
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "bgu-netiv-laakademia",
+      "claim": "BGU accepts its \"Netiv LaAkademia\" programme as a substitute for the psychometric.",
+      "source_url": "https://www.bgu.ac.il/media/0p3ppz0n/ידיעון-תואר-ראשון.pdf",
+      "raw_snippet": "המתבססות על ציוני הבגרות ,פטורים מבחינה פסיכומטרית /נתיב לאקדמיה ,בהתאם לתנאי המחלקות בהן",
+      "fetched_at": "2026-12-23T00:16:04+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "tau-online-courses-admission",
+      "claim": "TAU offers admission on the basis of online courses.",
+      "source_url": "https://go.tau.ac.il/he/psychometric-test",
+      "raw_snippet": "קבלה על סמך קורסים מקוונים",
+      "fetched_at": "2026-12-23T00:15:02+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ],
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "oleh-bonus-on-annual-grade",
+      "claim": "The school adds the immigrant bonus to the annual grade when it submits it, for regular external written papers in Hebrew.",
+      "source_url": "https://apps.education.gov.il/Mankal/horaa.aspx?siduri=83",
+      "raw_snippet": "לכלל התלמידים העולים הנבחנים בשאלוני בגרות רגילים, חיצוניים , בכתב בשפה העברית בכל המקצועות, כולל מתמטיקה ומקצועות מדעיים (לא כולל: שאלוני עולה חדש, דו-לשוניים, שאלונים ב על-פה וכן באנגלית ( תינתן תוספת נקודות לציון השנתי על-ידי בית הספר בשנת ההיבחנות בבחינת הבגרות (",
+      "fetched_at": "2026-12-23T00:14:09+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "ld-district-committee-summer-2027",
+      "claim": "For learning disability and ADHD, district-committee requests for summer תשפ\"ז closed on 1.12.2026 for grade 11, and for grade 10 students sitting the 35% humanities papers.",
+      "source_url": "https://meyda.education.gov.il/files/shefi/liikoheylemida/Idkun_Moadey_Hagasha_Tashpaz_Tashpach.pdf",
+      "raw_snippet": "תלמידי כיתה י\"א",
+      "fetched_at": "2026-12-23T10:45:47Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "ld-milkuyot-only-appeal",
+      "claim": "A student whose middle school ran the programme cannot apply to the district committee, only by the programme appeal.",
+      "source_url": "https://meyda.education.gov.il/files/shefi/liikoheylemida/Idkun_Moadey_Hagasha_Tashpaz_Tashpach.pdf",
+      "raw_snippet": "בחטיבת ביניים המיישמת את התכנית מלקויות ללמידה",
+      "fetched_at": "2026-12-23T10:45:47Z",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "externs-one-combined-request",
+      "claim": "External examinees file one combined accommodations request, once only.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
+      "raw_snippet": "יש להגיש את הבקשה להתאמות בכל המקצועות שבהם ייבחן הנבחן בעתיד באופן מרוכז ופעם אחת בלבד",
+      "fetched_at": "2026-12-23T10:45:47Z",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "nite-accommodations-two-months",
+      "claim": "NITE checks accommodation requests for up to 25 working days.",
+      "source_url": "https://www.nite.org.il/special-test-accommodations/request-submission/",
+      "raw_snippet": "הטיפול במסמכים ובדיקתם עשויים להימשך עד 25 ימי עבודה.",
+      "fetched_at": "2026-12-23T15:00:56Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/nite-tests-and-procedures.md"
+      ]
+    },
+    {
+      "claim_id": "nite-combined-version",
+      "claim": "The combined version appears in both English and Hebrew, with certain words translated into Italian, Portuguese and Spanish.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/test-languages/?lang=en",
+      "raw_snippet": "In the Combined/English version, the test appears in both English and Hebrew",
+      "fetched_at": "2026-12-23T15:00:56Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "nite-practice-estimate-table",
+      "claim": "NITE's autumn 2026 practice test has a table from the weighted score to an estimated 200-800 range.",
+      "source_url": "https://www.nite.org.il/wp-content/uploads/2026/10/psychometric_autumn_2026.pdf",
+      "raw_snippet": "טבלת מעבר מהציון המשוקלל לאומדן הציון הכללי",
+      "fetched_at": "2026-12-23T15:00:56Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "tau-english-4-units",
+      "claim": "TAU requires English (or French) at 4 units or more, at 55 or above.",
+      "source_url": "https://go.tau.ac.il/he/ba/bagrut",
+      "raw_snippet": "בחינת בגרות באנגלית (או צרפתית) ברמה של ארבע יחידות לפחות, בציון 55 לפחות",
+      "fetched_at": "2026-12-23T15:00:56Z",
+      "appears_in": [
+        "references/university-admission-guide.md",
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "externs-oleh-apply",
+      "claim": "An external examinee with oleh or returning-resident rights who wants accommodations must apply to the administration by the end of registration.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/TakanonExterni092026.pdf",
+      "raw_snippet": "נבחן שהוגדרו לו זכויות עולה חדש או תושב חוזר ומעוניין לקבל התאמות בדרכי היבחנות",
+      "fetched_at": "2026-12-23T15:00:56Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "special-education-school-committee",
+      "claim": "Accommodations of special-education pupils are decided by the school pedagogic committee and must be reported by the school.",
+      "source_url": "https://meyda.education.gov.il/files/Exams/HozerYearTashpaz2027.pdf",
+      "raw_snippet": "חובה לדווח התאמות לכלל תלמידי החינוך המיוחד על פי החלטת הוועדה הפדגוגית",
+      "fetched_at": "2026-12-23T15:00:56Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "bgu-english-4-units",
+      "claim": "BGU requires English at 4 units or more, at 55 or above.",
+      "source_url": "https://www.bgu.ac.il/media/0p3ppz0n/ידיעון-תואר-ראשון.pdf",
+      "raw_snippet": "עליה לכלול את המקצוע אנגלית לפחות עם 4יח\"ל בציון 55",
+      "fetched_at": "2026-12-23T15:30:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "claim_id": "link-huji",
+      "claim": "Website of the Hebrew University: https://new.huji.ac.il",
+      "source_url": "https://new.huji.ac.il",
+      "raw_snippet": "האוניברסיטה העברית בירושלים",
+      "fetched_at": "2026-12-23T17:00:00+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ]
+    },
+    {
+      "claim_id": "link-tau",
+      "claim": "Website of Tel Aviv University: https://www.tau.ac.il",
+      "source_url": "https://www.tau.ac.il",
+      "raw_snippet": "האוניברסיטה הגדולה והמגוונת בישראל | אוניברסיטת תל אביב",
+      "fetched_at": "2026-12-23T17:00:00+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ]
+    },
+    {
+      "claim_id": "link-technion",
+      "claim": "Website of the Technion: https://www.technion.ac.il",
+      "source_url": "https://www.technion.ac.il",
+      "raw_snippet": "הטכניון - מכון טכנולוגי לישראל",
+      "fetched_at": "2026-12-23T17:00:00+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ]
+    },
+    {
+      "claim_id": "link-haifa",
+      "claim": "Website of the University of Haifa: https://www.haifa.ac.il",
+      "source_url": "https://www.haifa.ac.il",
+      "raw_snippet": "אוניברסיטת חיפה – מצוינות אקדמית",
+      "fetched_at": "2026-12-23T17:00:00+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ]
+    },
+    {
+      "claim_id": "link-nite-practice",
+      "claim": "NITE practice tests page: https://www.nite.org.il/practice-tests/",
+      "source_url": "https://www.nite.org.il/practice-tests/",
+      "raw_snippet": "בחינות להתנסות - מרכז ארצי לבחינות ולהערכה",
+      "fetched_at": "2026-12-23T17:00:00+00:00",
+      "appears_in": [
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "link-bar-ilan",
+      "claim": "Bar-Ilan University is on the list of institutions NITE sends scores to. Its website address, https://www.biu.ac.il, is kept from the previous version: the site showed a bot check, so it was not opened for this release.",
+      "source_url": "https://www.nite.org.il/two-domain-psychometric-entrance-test/scores/reporting-to-institutions/",
+      "raw_snippet": "לאוניברסיטת אריאל בשומרון, לאוניברסיטה הפתוחה וכן למוסדות הלימוד שסימנתם כשנרשמתם לבחינה",
+      "fetched_at": "2026-12-23T17:00:00+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ]
+    },
+    {
+      "claim_id": "technion-recognised-technological",
+      "claim": "The Technion recognises six technological subjects: computer science, machine control, electronics and computers, engineering sciences, biotechnology and biotechnology systems. At 5 units they earn +25, or +30 in the combination.",
+      "source_url": "https://admissions.technion.ac.il/calculation-of-the-median-grade/",
+      "raw_snippet": "מדעי המחשב | בקרת מכונות | אלקטרוניקה ומחשבים | מדעי ההנדסה",
+      "fetched_at": "2026-12-23T19:00:00+00:00",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/university-admission-guide.md",
+        "references/bagrut-subjects-and-units.md",
+        "references/domain-checklist.md",
+        "scripts/bagrut-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "huji-direct-psychometric",
+      "claim": "HUJI: direct admission on the psychometric is for applicants entitled to a Bagrut certificate; a separate route exists for applicants aged 30 and over.",
+      "source_url": "https://info.huji.ac.il/reception-channels",
+      "raw_snippet": "על סמך בחינה פסיכומטרית (לזכאים לתעודת בגרות)",
+      "fetched_at": "2026-12-23T19:00:00+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "huji-certificate-or-substitute",
+      "claim": "HUJI: Bagrut entitlement is a necessary condition; others need a suitable substitute such as a mechina certificate.",
+      "source_url": "https://info.huji.ac.il/reception-components/Bagrut",
+      "raw_snippet": "זכאות לתעודת בגרות ע\"פ משרד החינוך הינה תנאי הכרחי לקבלה לתואר",
+      "fetched_at": "2026-12-23T19:00:00+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "tau-certificate-required",
+      "claim": "TAU: every applicant must be entitled to a Bagrut certificate, except graduates of a recognised mechina and technician diploma holders.",
+      "source_url": "https://go.tau.ac.il/he/ba/bagrut",
+      "raw_snippet": "חייבים להיות זכאים לתעודת בגרות למעט בוגרי מכינה קדם אקדמית מוכרת ובעלי דיפלומת הנדסאי",
+      "fetched_at": "2026-12-23T19:00:00+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "tau-one-exam-missing",
+      "claim": "TAU: in some humanities and arts departments, applicants missing one Bagrut exam can ask for conditional status and must complete the certificate by the end of year one.",
+      "source_url": "https://go.tau.ac.il/he/ba/bagrut",
+      "raw_snippet": "רשאים מועמדות ומועמדים שחסרה להם בחינת בגרות אחת לפנות ליחידת הרישום והקבלה",
+      "fetched_at": "2026-12-23T19:00:00+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md"
+      ]
+    },
+    {
+      "claim_id": "technion-full-certificate",
+      "claim": "The Technion asks for a full Bagrut certificate by the Ministry of Education requirements.",
+      "source_url": "https://admissions.technion.ac.il/acceptable-matriculations/",
+      "raw_snippet": "תעודת בגרות מלאה, על-פי דרישות משרד החינוך",
+      "fetched_at": "2026-12-23T19:00:00+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "bgu-certificate-required",
+      "claim": "BGU: an applicant must be entitled to a full Bagrut certificate; the humanities faculty can admit someone missing one exam on condition that it is completed by the end of the first year.",
+      "source_url": "https://www.bgu.ac.il/media/0p3ppz0n/ידיעון-תואר-ראשון.pdf",
+      "raw_snippet": "כדי להתקבל ללימודים באוניברסיטה נדרש המועמד להיות זכאי לתעודת בגרות מלאה",
+      "fetched_at": "2026-12-23T19:00:00+00:00",
+      "appears_in": [
+        "references/university-admission-guide.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23"
     }
   ]
 }

@@ -2,7 +2,7 @@
 """
 Bagrut & Psychometric Calculator
 
-Calculate Bagrut subject grades, weighted averages with bonus points,
+Calculate the grade of one Bagrut questionnaire, weighted averages with bonus points,
 and estimated university admission scores (sekhem).
 
 Usage:
@@ -30,12 +30,11 @@ def _check_range(value: float, low: float, high: float, label: str) -> float:
 
 
 def calculate_subject_grade(exam_score: float, magen_score: float) -> float:
-    """Calculate final Bagrut subject grade: 70% exam + 30% magen.
+    """Grade of ONE questionnaire: 70% exam + 30% magen.
 
-    70/30 is the majority rule. Some subjects publish a different split, and where
-    alternative school-based assessment is heavy the school share can exceed 30%.
-    Check the Ministry's current-year subject document before relying on this for a
-    specific subject.
+    This is the whole subject only when the subject has a single questionnaire and
+    no part graded by the school alone. Not for external examinees (no magen) and
+    not for the flexible humanities scheme.
     """
     _check_range(exam_score, GRADE_MIN, GRADE_MAX, "exam score")
     _check_range(magen_score, GRADE_MIN, GRADE_MAX, "magen score")
@@ -54,8 +53,10 @@ def calculate_subject_grade(exam_score: float, magen_score: float) -> float:
 # Technion (admissions.technion.ac.il/calculation-of-the-median-grade/):
 #   5 units: maths 30; physics/chemistry/biology/recognised technological 25;
 #   literature/Bible/history/English/Arabic/Hebrew-for-Arabic-speakers 25; other 20.
+#   Subjects in a science/technology combination earn 30 each. This script does not
+#   detect the combination: pass the 30 as the fourth field, name:units:grade:bonus.
 #   4 units: 10 for its listed "other subjects" group.
-# TAU (go.tau.ac.il/b.a_direct/how-to-calculate):
+# TAU (go.tau.ac.il/he/ba/how-to-calculate):
 #   5 units: maths 35; English/physics/chemistry/biology/Arabic/literature/history/
 #   Bible 25; other listed 20.  4 units: English and maths 12.5; other listed 10.
 TECHNION_5U = {
@@ -68,8 +69,18 @@ TECHNION_5U = {
     "history": 25, "היסטוריה": 25,
     "bible": 25, "tanakh": 25, "תנך": 25, 'תנ"ך': 25,
     "arabic": 25, "ערבית": 25,
+    # The six recognised technological subjects on the same page.
+    "computer science": 25, "מדעי המחשב": 25,
+    "machine control": 25, "בקרת מכונות": 25,
+    "electronics and computers": 25, "אלקטרוניקה ומחשבים": 25,
+    "engineering sciences": 25, "מדעי ההנדסה": 25,
+    "biotechnology": 25, "ביוטכנולוגיה": 25,
+    "biotechnology systems": 25, "מערכות ביוטכנולוגיה": 25,
 }
 TECHNION_4U_OTHER = 10
+# The Technion counts mathematics units double in its best average, at 4 and 5 units
+# and for every track except architecture and landscape architecture.
+MATH_NAMES = {"math", "mathematics", "מתמטיקה"}
 
 TAU_5U = {
     "math": 35, "mathematics": 35, "מתמטיקה": 35,
@@ -103,9 +114,9 @@ DEFAULT_BONUS_5U = {
     "כימיה": 25,
     "biology": 25,
     "ביולוגיה": 25,
-    # Computer Science is deliberately ABSENT: neither the Technion's nor TAU's
-    # published 5-unit table names it in a +25 row, so it falls through to the
-    # generic value and emits the "pass --bonus" warning rather than guessing.
+    # Computer Science is deliberately ABSENT here: the Technion gives it +25 and TAU
+    # does not name it in its +25 row, so without --institution it falls through to
+    # the generic value and emits the "pass --bonus" warning.
     "english": 25,
     "אנגלית": 25,
     "literature": 25,
@@ -176,6 +187,7 @@ def calculate_weighted_average(subjects: list[dict], institution: str = None) ->
     """
     total_weighted = 0
     total_units = 0
+    counted_units = 0
     details = []
 
     for subj in subjects:
@@ -185,8 +197,12 @@ def calculate_weighted_average(subjects: list[dict], institution: str = None) ->
         bonus = get_bonus_points(grade, units, name, subj.get("bonus"), institution)
         grade_with_bonus = grade + bonus
 
-        total_weighted += grade_with_bonus * units
+        doubled = (institution == "technion" and units in (4, 5)
+                   and name.strip().lower() in MATH_NAMES)
+        weight = units * 2 if doubled else units
+        total_weighted += grade_with_bonus * weight
         total_units += units
+        counted_units += weight
 
         details.append({
             "name": name,
@@ -196,11 +212,12 @@ def calculate_weighted_average(subjects: list[dict], institution: str = None) ->
             "grade_with_bonus": grade_with_bonus,
         })
 
-    average = round(total_weighted / total_units, 2) if total_units > 0 else 0
+    average = round(total_weighted / counted_units, 2) if counted_units > 0 else 0
 
     return {
         "average": average,
         "total_units": total_units,
+        "counted_units": counted_units,
         "subjects": details,
     }
 
@@ -269,7 +286,7 @@ def main():
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
-  Calculate a single subject grade:
+  Calculate the grade of one questionnaire:
     %(prog)s --mode subject --exam 82 --magen 90
 
   Calculate Bagrut weighted average:
@@ -305,8 +322,8 @@ Examples:
     parser.add_argument(
         "--bagrut-weight",
         type=float,
-        help="Bagrut weight in sekhem. REQUIRED: there is no default, because no "
-             "Israeli institution publishes a fixed split.",
+        help="Bagrut weight in sekhem. REQUIRED: there is no default, because "
+             "there is no national split.",
     )
     parser.add_argument(
         "--psychometric-weight",
@@ -330,12 +347,16 @@ Examples:
         if args.exam is None or args.magen is None:
             parser.error("--exam and --magen are required for subject mode")
         grade = calculate_subject_grade(args.exam, args.magen)
-        print(f"\nSubject Grade Calculation")
+        print(f"\nQuestionnaire Grade Calculation")
         print(f"{'='*40}")
         print(f"Exam score:      {args.exam}")
         print(f"Magen score:     {args.magen}")
         print(f"Formula:         ({args.exam} x 0.7) + ({args.magen} x 0.3)")
-        print(f"Final grade:     {grade}")
+        print(f"Grade:           {grade} (this questionnaire)")
+        print("\nNote: this is the grade of ONE questionnaire. Mathematics, English and"
+              "\nother subjects have several, combined on the school's weights, and some"
+              "\nsubjects also have a part graded only by the school. Ask the school"
+              "\nbefore treating it as the final subject grade.")
 
     elif args.mode == "average":
         if args.subjects is None:
@@ -355,11 +376,16 @@ Examples:
             )
         print(f"{'-'*60}")
         print(f"Total units:         {result['total_units']}")
+        if result["counted_units"] != result["total_units"]:
+            print(f"Units counted:       {result['counted_units']} (the Technion counts "
+                  f"4 and 5 unit\n                     mathematics double, except for "
+                  f"architecture and landscape architecture)")
         print(f"Weighted average:    {result['average']}")
         print(
             "\nNote: this averages EVERY subject you entered. Universities compute a"
-            "\nbest average, dropping the subjects that lower it, so treat this as a"
-            "\nfloor rather than as the number the university will use."
+            "\nbest average: they drop subjects that lower it, may cap it, and the"
+            "\nTechnion counts mathematics double (use --institution technion). The"
+            "\nuniversity's figure can be higher or lower than this one."
         )
 
     elif args.mode == "sekhem":
@@ -370,10 +396,10 @@ Examples:
         if args.bagrut_weight is None or args.psychometric_weight is None:
             parser.error(
                 "--bagrut-weight and --psychometric-weight are REQUIRED and have no "
-                "defaults. No Israeli institution publishes a fixed bagrut/"
-                "psychometric split: Tel Aviv University states its formula changes "
-                "yearly and uses a linear transformation, and the Technion publishes "
-                "formulas per faculty. Whatever you pass is YOUR assumption, not an "
+                "defaults. There is no national bagrut/psychometric split: Tel Aviv "
+                "University states its formula changes yearly and uses a linear "
+                "transformation, and the Technion publishes 0.5 x best average + "
+                "0.075 x psychometric - 19 for most tracks. Whatever you pass is YOUR assumption, not an "
                 "institutional figure. Use the institution's own calculator for a "
                 "real number."
             )
@@ -395,10 +421,10 @@ Examples:
         print(f"{'-'*50}")
         print(f"Estimated Sekhem:        {result['sekhem']}")
         print(
-            "\nNote: this is a rough orientation figure ONLY. No Israeli university"
-            "\npublishes a 40/60 split. Tel Aviv University states its formula changes"
-            "\nyearly and uses a linear transformation; the Technion publishes formulas"
-            "\nper faculty. Use the target institution's own sekhem calculator."
+            "\nNote: this is a rough orientation figure ONLY, on a scale no university"
+            "\nuses. Tel Aviv University states its formula changes yearly and uses a"
+            "\nlinear transformation; for most tracks the Technion publishes"
+            "\n0.5 x best average + 0.075 x psychometric - 19. Use the target institution's own sekhem calculator."
         )
 
     elif args.mode == "bonus":
