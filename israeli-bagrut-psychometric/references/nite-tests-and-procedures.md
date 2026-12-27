@@ -2,24 +2,21 @@
 
 Everything here is about מאל"ו (NITE) rather than the Ministry of Education.
 
-**Sourcing status, read this first.** Sections 2, 4 and 6 were read on nite.org.il on 2026-12-23. The
-retake rules in section 1 and the re-check deadlines in section 3 are **NOT confirmed** in this file:
-treat them as questions to ask NITE, not as figures to quote. This is the fastest-moving material in
+**Sourcing status, read this first.** Sections 2, 4 and 6 were read on nite.org.il on 2026-12-23, and
+sections 1 and 3 on 2026-12-24. This is the fastest-moving material in
 the skill, so open the page again before a student acts on a date or an amount.
 
 ## 1. Retaking the psychometric
 
-- **Reportedly no limit on the number of attempts. UNCONFIRMED this cycle.** Verify with NITE before relying on it.
-- **The prohibition on sitting consecutive dates is reported to have been abolished. UNCONFIRMED this cycle.**
-  Students widely believe a spacing rule still exists. Do NOT tell a student the ban is gone on the
-  strength of this file alone: if they act on it and it is wrong, they lose a whole sitting. Send them
-  to NITE to confirm before they plan around it.
+- **No limit on the number of attempts, consecutive dates included.** NITE says so in its registration
+  procedures (https://www.nite.org.il/two-domain-psychometric-entrance-test/registration-procedures/).
+  AMIRNET does have a spacing rule, 35 days.
 - Every score stays valid for at least 7 years, old three-domain and new two-domain formats alike.
-  Institutions generally read the highest, but that is the institution's rule, not NITE's, so check.
+  Whether the highest one counts is the institution's rule, not NITE's, so check.
 
 ## 2. Accommodated testing (תנאים מותאמים)
 
-- The request deadline is the **same date as the registration deadline** for the session. Extra documents and appeals must also arrive by then, and a check takes up to 25 working days. NITE recommends filing **at least two months before**; in the last month there will most likely be no time to add documents or appeal. For April 2027 file now, for July by 13.3.2027, for September by 12.5.2027.
+- The request deadline is the **same date as the registration deadline** for the session. Extra documents and appeals must also arrive by then, and a check takes up to 25 working days. NITE recommends filing **at least two months before** (https://www.nite.org.il/special-test-accommodations/request-submission/); in the last month there will most likely be no time to add documents or appeal. For April 2027 file now, for July by 13.3.2027, for September by 12.5.2027.
 - Ask again for every new session, and separately for AMIRNET.
 - Accommodated sittings run alongside each regular date or within about three weeks of it.
 - Held in Israel only.
@@ -28,40 +25,40 @@ the skill, so open the page again before a student acts on a date or an amount.
 
 ## 3. Re-checking an answer sheet (בדיקה חוזרת)
 
-- A manual re-scan of the answer sheet. The request window is reported as **3 months** from the test
-  date and the result as **7 working days**, both UNCONFIRMED this cycle. Confirm the current windows
-  with NITE rather than quoting these.
-- Carries a handling fee, refunded if an error is found. NITE does not publish the amount on the
-  reevaluation page, so do not quote a figure.
+- A manual re-scan of the answer sheet. Ask within **3 months** of the test date. NITE sends the
+  result within **7 working days** of receiving the request and the fee.
+- Carries a handling fee, refunded if an error is found. Read the
+  amount on the payment form that the re-check page links to.
 - **The writing task is not re-graded.** Only the machine-scored sheet is re-checked.
 
 ## 4. Fees and money
 
 - Psychometric: 495 NIS standard, 745 late, 1,240 on the test day, 90 to change the date.
-- Late registration: **150 percent** of the regular fee, up to 8 business days before.
+- Late registration: **150 percent** of the regular fee, up to 8 business days before, if places remain. It gives no choice of region, and there is no late registration for accommodated tests.
 - Cancelling the **psychometric**: free within 48 hours; 5 percent within 14 days; 15 percent after that but before
   registration closes; 30 percent after closing.
 - Changing the psychometric date: free until registration closes. After that, possible only from a week
   after the test, for **18 percent** of the fee.
 - **AMIRNET: 315 NIS.** Changing the date or place is free until two working days before the test, and
   costs 142 NIS after the test day. Cancelling has its own terms: https://www.nite.org.il/registration-changes/
-- No fee-reduction or exemption path was found on NITE's site. This was searched for positively
-  rather than assumed absent, and the result is UNVERIFIED, not "there is none". Tell a student who
-  needs one to ask NITE directly rather than telling them no such thing exists.
+- A student who needs a lower fee should ask NITE directly.
+- Reservists who could not reach a test because of their service: NITE's site announces a free date
+  change or cancellation for them. Ask NITE for the current terms.
 
 ## 5. The rest of the NITE test family
 
-A student is routinely routed to the wrong test because only the psychometric is well known. The
-psychometric is not the entrance test for several of the most competitive tracks.
+Some tracks need another NITE test beside the psychometric. The programme's own admission page says
+which one.
 
 | Test | What it is for |
 |---|---|
-| מו"ר / מרק"ם | Medical school admission systems. A student who says "I want medicine" needs this, not just a high PET |
-| מר"ב | A further medical-admission system |
+| מו"ר / מרק"ם | Assessment for six-year medicine programmes, beside the psychometric. Candidates are invited from the lists the universities send |
 | מתא"ם | Admission to a master's in psychology |
-| יע"ל / יעלנט | Hebrew-knowledge test for non-Hebrew examinees. Free straight after a non-Hebrew PET. Reported separately from the PET score; some institutions make it an admission condition, not merely placement |
-| אמירם / אמירנט | English placement, and from December 2026 the sole English measure for higher-education admission, since English left the psychometric |
-| מימ"ד, מת"ל, מכון אלה, שאו"ל | Further NITE instruments; route by name rather than guessing |
+| מימ"ד | Entrance to pre-academic preparatory programmes (mechinot) |
+| יע"ל / יעלנט | Hebrew-knowledge test for examinees who did not take the psychometric in Hebrew. Reported separately from the psychometric score |
+| אמירנט | English level. From December 2026 it replaces the English part of the psychometric. NITE says it is the test for this unless an institution's registration rules say otherwise, and an older English score may still be accepted |
+
+For any other NITE test, open its page on https://www.nite.org.il.
 
 ## 6. Score reporting
 
@@ -72,7 +69,7 @@ psychometric is not the entrance test for several of the most competitive tracks
 
 ## 7. Appeals on the Bagrut side
 
-Distinct from a NITE re-check and often confused with it. A Bagrut grade appeal runs through the
-Ministry's ערעור process (the שילובית system), and the school summary grade has its own route. Send
+Not the same as a NITE re-check. A Bagrut grade appeal runs through the Ministry's appeal process: a
+school files it in the Shilovit system (שילובית), and an external examinee files it with the externs administration. Send
 the student to their school and to the Ministry's exams portal; do not describe a NITE re-check
 procedure to a student asking about a Bagrut grade.
